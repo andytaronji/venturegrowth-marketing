@@ -78,12 +78,12 @@ export default function RootLayout({
       <body
         className="antialiased min-h-screen flex flex-col font-sans"
       >
-        {/* Deferred Google Analytics - Load after page interaction */}
+        {/* Google Analytics + Ads - load afterInteractive so the page_view fires reliably on every visit */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-8ZZWWGRYWN"
-          strategy="lazyOnload"
+          strategy="afterInteractive"
         />
-        <Script id="google-analytics-combined" strategy="lazyOnload">
+        <Script id="google-analytics-combined" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
@@ -97,8 +97,8 @@ export default function RootLayout({
           `}
         </Script>
         
-        {/* Google Ads Conversion Tracking - Deferred */}
-        <Script id="google-ads-conversion" strategy="lazyOnload">
+        {/* Google Ads Conversion Tracking */}
+        <Script id="google-ads-conversion" strategy="afterInteractive">
           {`
             function gtagReportConversion() {
               gtag('event', 'conversion', {
