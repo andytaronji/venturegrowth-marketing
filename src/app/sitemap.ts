@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { blogPosts } from '@/data/blogPosts';
+import { CITIES, MATRIX_SERVICE_SLUGS } from '@/data/serviceCities';
 
 const SITE = 'https://www.digitalmosaicstudios.com';
 
@@ -35,5 +36,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     };
   });
 
-  return [...staticPages, ...blogPages];
+  // Service × city matrix pages.
+  const serviceCityPages: MetadataRoute.Sitemap = MATRIX_SERVICE_SLUGS.flatMap((slug) =>
+    CITIES.map((c) => ({
+      url: `${SITE}/services/${slug}/${c.slug}`,
+      lastModified: now,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    }))
+  );
+
+  return [...staticPages, ...blogPages, ...serviceCityPages];
 }
