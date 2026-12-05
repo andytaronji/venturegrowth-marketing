@@ -15,7 +15,7 @@ const WhyChooseUsSection = () => {
       ),
       title: 'Proven ROI',
       description: 'Our startup and small business clients see remarkable growth: 3x increase in demo signups for tech startups, 40% sales growth for retailers, and doubled inbound leads in 60 days.',
-      stat: '3x Demo Signups'
+      stat: 'Growth-focused strategy'
     },
     {
       icon: (
@@ -25,7 +25,7 @@ const WhyChooseUsSection = () => {
       ),
       title: 'Industry Expertise',
       description: 'Specialized knowledge in SaaS, e-commerce, professional services, and real estate marketing. We understand your growth challenges, customer acquisition costs, and scaling strategies.',
-      stat: '100+ Growing Businesses'
+      stat: 'Built for small businesses'
     },
     {
       icon: (
@@ -35,7 +35,7 @@ const WhyChooseUsSection = () => {
       ),
       title: 'Fast Turnaround',
       description: 'Most projects launch within 2-4 weeks. We know startups and growing businesses can\'t wait months for results—you need marketing that drives growth now.',
-      stat: '2-4 Week Launch'
+      stat: 'Timeline scoped to you'
     },
     {
       icon: (
@@ -138,7 +138,7 @@ const WhyChooseUsSection = () => {
                   <h3 className="font-figtree text-lg md:text-xl font-bold text-primary mb-1">
                     {benefit.title}
                   </h3>
-                  <div className="text-accent text-sm font-semibold font-figtree">
+                  <div className="text-primary text-sm font-semibold font-figtree">
                     {benefit.stat}
                   </div>
                 </div>
