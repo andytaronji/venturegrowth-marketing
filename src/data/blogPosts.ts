@@ -987,3 +987,8 @@ export function getAllCategories(): string[] {
   const categories = blogPosts.map(post => post.category);
   return [...new Set(categories)];
 }
+
+// Helper function to get a single post by its id (used as the URL slug)
+export function getBlogPostBySlug(slug: string): BlogPost | undefined {
+  return blogPosts.find(post => post.id === slug);
+}

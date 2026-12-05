@@ -10,7 +10,6 @@ interface BlogCardProps {
   publishDate: string;
   slug: string;
   featured?: boolean;
-  onReadMore: () => void;
 }
 
 const BlogCard = ({ 
@@ -19,9 +18,8 @@ const BlogCard = ({
   category, 
   readTime, 
   publishDate, 
-  slug, 
+  slug,
   featured = false,
-  onReadMore
 }: BlogCardProps) => {
 
   const getCategoryColor = (category: string) => {
@@ -64,25 +62,21 @@ const BlogCard = ({
 
         {/* Read more button */}
         <div className="mt-auto">
-          <button
-            onClick={(e) => {
-              e.preventDefault();
-              e.stopPropagation();
-              onReadMore();
-            }}
+          <Link
+            href={`/blog/${slug}`}
             className="font-figtree inline-flex items-center text-accent font-medium hover:text-light-accent transition-colors duration-200 group/link relative z-10"
-            style={{ pointerEvents: 'auto' }}
+            aria-label={`Read more: ${title}`}
           >
             Read More
-            <svg 
-              className="ml-2 w-4 h-4 transform group-hover/link:translate-x-1 transition-transform duration-200" 
-              fill="none" 
-              stroke="currentColor" 
+            <svg
+              className="ml-2 w-4 h-4 transform group-hover/link:translate-x-1 transition-transform duration-200"
+              fill="none"
+              stroke="currentColor"
               viewBox="0 0 24 24"
             >
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
             </svg>
-          </button>
+          </Link>
         </div>
 
         {/* Decorative elements */}
