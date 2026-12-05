@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from 'react';
 import Link from 'next/link';
-import CldImageWrapper from './CldImageWrapper';
+import BrandMosaic from './BrandMosaic';
 
 const AboutBusinessFocusSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
@@ -101,17 +101,7 @@ const AboutBusinessFocusSection = () => {
               {/* Image */}
               <div className="relative h-96 w-full order-2 md:order-2">
                 <div className="relative h-full w-full overflow-hidden rounded-lg">
-                  <CldImageWrapper
-                    src="u9524928111_A_crisp_professional_mosaic-style_timeline_beside_a26591de-e997-440a-a17c-edbf4462fc63_1_tnxl1s"
-                    alt="Digital Mosaic Studios Blue-Collar Expertise"
-                    width={800}
-                    height={600}
-                    crop="fit"
-                    gravity="auto"
-                    quality="auto:best"
-                    className="rounded-lg shadow-subtle absolute inset-0 w-full h-full object-contain"
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                  />
+                  <BrandMosaic className="absolute inset-0 h-full w-full shadow-subtle" />
               </div>
             </div>
           </div>

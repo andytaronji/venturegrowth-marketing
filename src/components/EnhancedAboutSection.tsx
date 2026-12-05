@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from 'react';
 import Link from 'next/link';
-import CldImageWrapper from './CldImageWrapper';
+import BrandMosaic from './BrandMosaic';
 
 interface FeatureItem {
   title: string;
@@ -54,7 +54,7 @@ const EnhancedAboutSection = ({
   ],
   ctaText = "Learn More About Us",
   ctaLink = "/about",
-  imageSrc = "https://res.cloudinary.com/di4phdven/image/upload/v1752188902/u9524928111_glass_capsule_luxury_clothing_studio_ghibli_beach_43c21d6e-d75f-46ef-95b2-331e3eb6e258_0_zts6p1.png",
+  imageSrc = "",
   imageAlt = "About Digital Mosaic Studios"
 }: EnhancedAboutSectionProps) => {
   const sectionRef = useRef<HTMLElement>(null);
@@ -145,18 +145,7 @@ const EnhancedAboutSection = ({
           </div>
           
           <div className="relative h-96 w-full">
-            <CldImageWrapper
-              src={imageSrc}
-              alt={imageAlt}
-              width={800}
-              height={600}
-              crop="fit"
-              gravity="auto"
-              quality="auto:best"
-              className="animate-image-reveal rounded-lg shadow-subtle absolute inset-0 w-full h-full object-cover"
-              sizes="(max-width: 768px) 100vw, 50vw"
-              style={{ transitionDelay: '1.5s' }}
-            />
+            <BrandMosaic className="animate-image-reveal shadow-subtle absolute inset-0 h-full w-full" />
           </div>
         </div>
         
