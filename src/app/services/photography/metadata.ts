@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     siteName: 'Digital Mosaic Studios',
     images: [
       {
-        url: 'https://res.cloudinary.com/di4phdven/image/upload/c_fill,w_1200,h_630/f_auto/q_auto:best/v1/nice_vnyvxy',
+        url: 'https://www.digitalmosaicstudios.com/og-image.png',
         width: 1200,
         height: 630,
         alt: 'Digital Mosaic Studios - Professional Photography & SEO Image Optimization in Atlanta, Georgia',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Professional Photography & SEO Image Optimization | Digital Mosaic Studios',
     description: 'On-site professional photography with full SEO image optimization. Packages from $500. Atlanta, Marietta & Georgia.',
-    images: ['https://res.cloudinary.com/di4phdven/image/upload/c_fill,w_1200,h_630/f_auto/q_auto:best/v1/nice_vnyvxy'],
+    images: ['https://www.digitalmosaicstudios.com/og-image.png'],
   },
   robots: {
     index: true,
