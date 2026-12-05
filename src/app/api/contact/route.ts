@@ -17,7 +17,14 @@ export async function POST(request: NextRequest) {
 
     // Parse the request body
     const body = await request.json();
-    const { name, email, phone, subject, message, recaptchaToken } = body;
+    const { name, email, phone, subject, message, recaptchaToken, website, company_name } = body;
+
+    // Honeypot: these hidden fields are invisible to real users. If a bot fills
+    // either one, silently accept the request (so it doesn't learn it was caught)
+    // but never send the email.
+    if (website || company_name) {
+      return NextResponse.json({ success: true }, { status: 200 });
+    }
 
     // Verify reCAPTCHA token
     if (!recaptchaToken) {

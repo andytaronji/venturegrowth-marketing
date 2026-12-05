@@ -1,12 +1,10 @@
 'use client';
 
 import { useEffect, useRef, useState, useMemo } from 'react';
-import Link from 'next/link';
 import { metadata } from './metadata';
 import BlogCard from '@/components/BlogCard';
-import BlogModal from '@/components/BlogModal';
 import EnhancedCTASection from '@/components/EnhancedCTASection';
-import { blogPosts, getAllCategories, BlogPost } from '@/data/blogPosts';
+import { blogPosts, getAllCategories } from '@/data/blogPosts';
 import { useGSAPAnimation } from '@/components/GSAPProvider';
 
 export default function BlogPage() {
@@ -16,11 +14,7 @@ export default function BlogPage() {
   const filtersRef = useRef<HTMLElement>(null);
   const blogGridRef = useRef<HTMLElement>(null);
   const { gsap } = useGSAPAnimation();
-  
-  // Modal state
-  const [selectedPost, setSelectedPost] = useState<BlogPost | null>(null);
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  
+
   // Filter state
   const [selectedCategory, setSelectedCategory] = useState<string>('All Posts');
   const [filterSectionRevealed, setFilterSectionRevealed] = useState<boolean>(false);
@@ -148,17 +142,6 @@ export default function BlogPage() {
   }, [filteredPosts, filterSectionRevealed]);
 
 
-  // Modal handlers
-  const openModal = (post: BlogPost) => {
-    setSelectedPost(post);
-    setIsModalOpen(true);
-  };
-
-  const closeModal = () => {
-    setIsModalOpen(false);
-    setSelectedPost(null);
-  };
-
   // Filter handlers
   const handleCategoryFilter = (category: string) => {
     setSelectedCategory(category);
@@ -249,7 +232,7 @@ export default function BlogPage() {
             <div className="max-w-7xl mx-auto container-padding">
               <h2 className="sr-only">Blog Posts</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {filteredPosts.map((post, index) => (
+                {filteredPosts.map((post) => (
                   <div key={post.id} className="animate-blog-card">
                     <BlogCard
                       title={post.title}
@@ -259,7 +242,6 @@ export default function BlogPage() {
                       publishDate={post.date}
                       slug={post.id}
                       featured={false}
-                      onReadMore={() => openModal(post)}
                     />
                   </div>
                 ))}
@@ -278,13 +260,6 @@ export default function BlogPage() {
           />
         </div>
       </div>
-
-      {/* Blog Modal */}
-      <BlogModal
-        post={selectedPost}
-        isOpen={isModalOpen}
-        onClose={closeModal}
-      />
     </>
   );
 }
