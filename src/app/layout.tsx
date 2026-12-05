@@ -6,6 +6,7 @@ import EnhancedFooter from "@/components/EnhancedFooter";
 import LocalBusinessSchema from "@/components/LocalBusinessSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { GSAPProvider } from "@/components/GSAPProvider";
+import CookieConsent from "@/components/CookieConsent";
 
 // Montserrat fonts are imported in globals.css via @fontsource
 // Roboto removed to reduce bundle size - using system fonts as fallback
@@ -87,12 +88,31 @@ export default function RootLayout({
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
+
+            // Consent Mode v2 — deny analytics/ads storage by default until the user accepts (see CookieConsent)
+            gtag('consent', 'default', {
+              'ad_storage': 'denied',
+              'analytics_storage': 'denied',
+              'ad_user_data': 'denied',
+              'ad_personalization': 'denied',
+              'functionality_storage': 'granted',
+              'security_storage': 'granted',
+              'wait_for_update': 500
+            });
+            // Re-apply a previously granted choice before the banner mounts
+            try {
+              if (localStorage.getItem('dms_cookie_consent') === 'granted') {
+                gtag('consent', 'update', {
+                  'ad_storage': 'granted',
+                  'analytics_storage': 'granted',
+                  'ad_user_data': 'granted',
+                  'ad_personalization': 'granted'
+                });
+              }
+            } catch (e) {}
+
             gtag('js', new Date());
-            
-            // Google Analytics
             gtag('config', 'G-8ZZWWGRYWN');
-            
-            // Google Ads
             gtag('config', 'AW-17079402860');
           `}
         </Script>
@@ -118,6 +138,7 @@ export default function RootLayout({
           </main>
           <EnhancedFooter />
         </GSAPProvider>
+        <CookieConsent />
       </body>
     </html>
   );
