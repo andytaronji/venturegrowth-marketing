@@ -7,14 +7,12 @@ import EnhancedHero from "@/components/EnhancedHero";
 import EnhancedServicesSection from "@/components/EnhancedServicesSection";
 import WhyChooseUsSection from "@/components/WhyChooseUsSection";
 import PopInCTASection from "@/components/PopInCTASection";
-import TestimonialsSection from "@/components/TestimonialsSection";
 import ReadyToJoinCTASection from "@/components/ReadyToJoinCTASection";
 import EnhancedAboutSection from "@/components/EnhancedAboutSection";
 import EnhancedCTASection from "@/components/EnhancedCTASection";
 import CldImageWrapper from "@/components/CldImageWrapper";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import FAQSchema from "@/components/FAQSchema";
-import ReviewSchema from "@/components/ReviewSchema";
 import { useGSAPAnimation } from "@/components/GSAPProvider";
 
 export default function Home() {
@@ -27,8 +25,7 @@ export default function Home() {
     <>
       <OrganizationSchema />
       <FAQSchema />
-      <ReviewSchema />
-      
+
       {/* Sophisticated dark background container */}
       <div className="relative min-h-screen overflow-hidden bg-dark-solid">
         {/* Elegant decorative elements for premium feel */}
@@ -45,7 +42,6 @@ export default function Home() {
           <EnhancedServicesSection />
           <WhyChooseUsSection />
           <PopInCTASection />
-          <TestimonialsSection />
           <ReadyToJoinCTASection />
           <EnhancedAboutSection />
           <EnhancedCTASection 
