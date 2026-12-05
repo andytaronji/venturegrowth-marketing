@@ -3,7 +3,6 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import CldImageWrapper from './CldImageWrapper';
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -36,17 +35,13 @@ const Navbar = () => {
           <div className="flex items-center">
             <Link href="/" className="flex-shrink-0 flex items-center">
               <div className="mr-2">
-                <CldImageWrapper
-                  src="u9524928111_A_crisp_white_circle_intersected_by_layered_geome_350a4477-3775-4097-b658-86a65017fdc3_3_vheyy9"
-                  alt="Digital Mosaic Studios - Marketing Consulting & Web Design in Marietta, Atlanta, Georgia"
+                <Image
+                  src="/dms-logo.png"
+                  alt="Digital Mosaic Studios - Marketing & Web Design in Marietta, Atlanta, Georgia"
                   width={40}
                   height={40}
-                  crop="fit"
-                  gravity="center"
                   className="rounded-full w-10 h-10 object-cover"
-                  sizes="40px"
-                  priority={true}
-                  loading="eager"
+                  priority
                 />
               </div>
               <span className="text-xl font-figtree font-semibold text-white">

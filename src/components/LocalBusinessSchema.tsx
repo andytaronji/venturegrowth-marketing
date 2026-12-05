@@ -4,8 +4,8 @@ const schema = {
   'name': 'Digital Mosaic Studios',
   'description': 'Premium web design, custom SaaS tools, and data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.',
   'url': 'https://www.digitalmosaicstudios.com',
-  'logo': 'https://res.cloudinary.com/di4phdven/image/upload/v1752194892/u9524928111_A_crisp_white_circle_intersected_by_layered_geome_350a4477-3775-4097-b658-86a65017fdc3_3_vheyy9.png',
-  'image': 'https://res.cloudinary.com/di4phdven/image/upload/c_fill,w_1200,h_630/f_auto/q_auto:best/v1/nice_vnyvxy',
+  'logo': 'https://www.digitalmosaicstudios.com/dms-logo.png',
+  'image': 'https://www.digitalmosaicstudios.com/og-image.png',
   'telephone': '404-861-7744',
   'email': 'infodigitalmosaicstudios@gmail.com',
   'address': {
