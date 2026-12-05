@@ -198,8 +198,17 @@ const EnhancedFooter = () => {
                 </Link>
               </li>
               <li>
-                <Link 
-                  href="/privacy-policy" 
+                <Link
+                  href="/faq"
+                  className="font-figtree footer-link text-white text-opacity-90 text-sm hover:text-accent transition-colors duration-200 gsap-will-change text-on-dark"
+                  style={{ textShadow: '0 1px 2px rgba(0, 0, 0, 0.2)' }}
+                >
+                  FAQ
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/privacy-policy"
                   className="font-figtree footer-link text-white text-opacity-90 text-sm hover:text-accent transition-colors duration-200 gsap-will-change text-on-dark"
                   style={{ textShadow: '0 1px 2px rgba(0, 0, 0, 0.2)' }}
                 >
