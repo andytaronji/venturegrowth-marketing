@@ -60,6 +60,21 @@ export const faqs: FAQ[] = [
   },
   {
     category: 'Web Design',
+    q: 'Do I own my website, content, and domain?',
+    a: 'You can. We offer a release option — once it’s settled, the website, its content, and the domain transfer to you to own outright. We’ll walk through exactly what’s included during your consultation.',
+  },
+  {
+    category: 'Web Design',
+    q: 'What do you build websites on?',
+    a: 'We build on modern, fast frameworks like Next.js and React, and we can take on a wide range of custom builds. We match the approach to what your project actually needs rather than forcing it into a one-size template.',
+  },
+  {
+    category: 'Web Design',
+    q: 'Can you handle hosting, domains, and email setup for me?',
+    a: 'Yes. We can register your domain, host the site for you, and set up your professional email and workspace accounts. These come as add-ons priced to your setup, which we’ll go over in your consultation.',
+  },
+  {
+    category: 'Web Design',
     q: 'Do you provide ongoing website maintenance and updates?',
     a: 'Yes. We offer ongoing updates, security monitoring, performance checks, and content changes to help keep your site fast, current, and protected after launch.',
   },
@@ -104,21 +119,26 @@ export const faqs: FAQ[] = [
     q: 'How do you measure and report results?',
     a: 'We track the metrics that matter — traffic, search rankings, leads, and conversions — and share them in plain, clear reports so you can always see what your investment is doing.',
   },
+  {
+    category: 'Digital Marketing',
+    q: 'Do you run paid ads, or focus on organic growth?',
+    a: 'Both — it depends on your budget and goals. We can focus on organic growth through SEO, content, and social, run paid ads, or combine the two. We’ll recommend the right mix for where your business is right now.',
+  },
 ];
 
 /*
-OWNER-CONFIRM NOTES — items to verify before publishing figures or adding these answers:
-Pricing (kept out of live copy):
-- Web design: Andrew mentioned "$120 / site design." $120 for a full site reads as unusually low to a prospect;
-  confirm whether that's a starting price, per-page, or intentional positioning.
-- Social: ~$120 for 4 pieces/month, $250/month management minimum. Confirm before publishing figures.
-- Contact phone: old copy listed 404-861-7744 (the Gardening Thyme / Towne Lake line). Confirm the correct DMS number.
-- "Custom SaaS tools": old FAQ claimed it; dropped because it isn't in Andrew's stated offering. Add back only if real.
+OWNER NOTES (status as of 2026-12-05):
+RESOLVED by Andrew:
+- Phone: 404-861-7744 is also the DMS number. OK to use.
+- Web-design pricing: ~$120 is PER PAGE, varies static vs. dynamic (working buttons, etc.). Kept consultation-framed in copy.
+- Social: $30/post; ~$120 = 4 posts/mo; $250/mo management is an ADD-ON on top of post cost. Kept consultation-framed in copy.
+- Ownership: clients can own site/content/domain via a release option (added to FAQ).
+- Platform: Next.js / React, plus custom builds (added to FAQ; "built with Claude" phrased as modern/custom tooling).
+- Hosting/domains/email: offered as scope-priced add-ons (added to FAQ).
+- Paid ads: both organic and paid depending on budget/goals (added to FAQ).
 
-High-intent questions NOT added yet because they need Andrew's answer (don't guess policy):
-- "Do I own my website, content, and domain after it's built?" (ownership/lock-in terms)
-- "What platform will you build on (WordPress / custom)?"
-- "Do you offer hosting, domains, and email setup?"
-- "Do you run Google / social media ads (paid advertising)?" (service-scope: confirm offered, or clarify DMS focuses on organic)
-- "Do you require a long-term contract or monthly retainer?"
+STILL OPEN:
+- Custom SaaS tools: REAL offering, but the existing pages describing it are old and need an honest review/revision
+  before the claim goes back into the FAQ. (On the overhaul checklist.)
+- Contract/retainer: Andrew wants to decide after reviewing the industry standard together — no FAQ entry yet.
 */
