@@ -1,7 +1,7 @@
 // Digital Mosaic Studios — FAQ data (single source of truth for the /faq page AND the FAQPage schema).
 // HONESTY RULES: every answer must be true to the real offering. No invented stats, timelines, or guarantees.
-// Pricing is intentionally kept consultation-framed here (exact figures confirmed with Andrew before any are published).
-// See the review notes at the bottom for items flagged for Andrew's confirmation.
+// Pricing is intentionally kept consultation-framed (exact figures confirmed with Andrew before any are published).
+// Answers lead with the direct answer first (AEO: better for AI snippets). See owner-confirm notes at the bottom.
 
 export interface FAQ {
   q: string;
@@ -29,7 +29,12 @@ export const faqs: FAQ[] = [
   {
     category: 'General',
     q: 'How long does a project take?',
-    a: 'Turnaround starts at about one week, depending on scope. We set a clear timeline for your specific project during the free consultation.',
+    a: 'It depends on scope. A focused small-business project can start coming together in about a week, while larger or more custom builds take longer. We set a clear timeline for your specific project during the free consultation.',
+  },
+  {
+    category: 'General',
+    q: 'Is a new website or better SEO worth it for a small business?',
+    a: 'For most local businesses, yes. A fast, findable website plus steady local SEO is how new customers discover you when they search — and we focus on the winnable local searches first so the investment works as hard as it can.',
   },
   {
     category: 'General',
@@ -41,7 +46,7 @@ export const faqs: FAQ[] = [
   {
     category: 'Web Design',
     q: 'How much does a website cost?',
-    a: 'Every site is scoped to what your business actually needs, so we set pricing during a free consultation to fit your goals and budget rather than quoting a one-size-fits-all number. We work hard to keep quality web design accessible for small businesses.',
+    a: 'Website pricing depends on what your business actually needs, so we scope it during a free consultation rather than quoting a one-size-fits-all number. We work hard to keep quality web design accessible for small businesses, and you’ll get a clear quote before any work begins.',
   },
   {
     category: 'Web Design',
@@ -50,8 +55,13 @@ export const faqs: FAQ[] = [
   },
   {
     category: 'Web Design',
+    q: 'Can you redesign my existing website, or do you only build new ones?',
+    a: 'Often we can redesign it. We’ll review your current site and recommend whether a refresh or a full rebuild gives you the best result for your budget and goals.',
+  },
+  {
+    category: 'Web Design',
     q: 'Do you provide ongoing website maintenance and updates?',
-    a: 'Yes. We can handle ongoing updates, security, performance, and content changes so your site stays fast, current, and secure after launch.',
+    a: 'Yes. We offer ongoing updates, security monitoring, performance checks, and content changes to help keep your site fast, current, and protected after launch.',
   },
   {
     category: 'Web Design',
@@ -63,7 +73,7 @@ export const faqs: FAQ[] = [
   {
     category: 'SEO',
     q: 'How long does SEO take to work?',
-    a: 'SEO compounds over months, not days. Most sites see meaningful movement over roughly three to six months as pages get indexed and authority builds — faster on lower-competition local terms, slower on competitive ones. We prioritize the winnable local searches first so progress shows up sooner.',
+    a: 'SEO compounds over months, not days. Most sites see meaningful movement over roughly three to six months as pages get indexed and authority builds — faster on lower-competition local terms, slower on competitive ones. We prioritize the winnable local searches first so progress shows up sooner. No one can guarantee specific rankings, but this is how durable results get built.',
   },
   {
     category: 'SEO',
@@ -80,26 +90,35 @@ export const faqs: FAQ[] = [
   {
     category: 'Social Media',
     q: 'What do your social media services include?',
-    a: 'Our social packages start with a set amount of original content created and delivered for you each month (about one piece a week), and scale up to full account management where we run the posting and engagement for you. We confirm the right package in your consultation.',
+    a: 'Our social packages start with a set number of original posts created and delivered for you each month (about one a week), and scale up to full account management where we handle posting and engagement for you. We confirm the right package in your consultation.',
   },
 
   // ---- Digital Marketing ----
   {
     category: 'Digital Marketing',
     q: 'What does your digital marketing include?',
-    a: 'It’s built around a consultation and your goals. Depending on what you need, it can include content creation, website and SEO audits, marketing analysis, and a digital-strategy roadmap — a plan for how your marketing works together and grows over time.',
+    a: 'Depending on your goals, it can include a digital-strategy roadmap, content creation, website and SEO audits, and marketing analysis — a plan for how all your marketing works together and grows over time. We shape the exact mix around your goals in a free consultation.',
+  },
+  {
+    category: 'Digital Marketing',
+    q: 'How do you measure and report results?',
+    a: 'We track the metrics that matter — traffic, search rankings, leads, and conversions — and share them in plain, clear reports so you can always see what your investment is doing.',
   },
 ];
 
 /*
-REVIEW NOTES — items flagged for Andrew to confirm before exact figures go live:
-- Web design price: Andrew mentioned "$120 / site design." Kept consultation-framed here because $120 for a full
-  website reads as unusually low to a prospect (could undercut perceived value or look like a typo). Confirm whether
-  that's a starting price, per-page, or intentional positioning before publishing a number.
-- Social pricing: Andrew mentioned ~$120 for 4 pieces/month and a $250/month minimum for full management. Kept
-  descriptive here; confirm exact figures before publishing them.
-- Contact phone: the old FAQ listed 404-861-7744 (the Gardening Thyme / Towne Lake line). Confirm the correct DMS
-  contact number before putting a phone number on the FAQ/contact.
-- "Custom SaaS tools": the old FAQ claimed this as a service. Dropped here because it isn't in Andrew's stated
-  offering (web design, SEO, social, digital marketing, photography). Add back only if it's real.
+OWNER-CONFIRM NOTES — items to verify before publishing figures or adding these answers:
+Pricing (kept out of live copy):
+- Web design: Andrew mentioned "$120 / site design." $120 for a full site reads as unusually low to a prospect;
+  confirm whether that's a starting price, per-page, or intentional positioning.
+- Social: ~$120 for 4 pieces/month, $250/month management minimum. Confirm before publishing figures.
+- Contact phone: old copy listed 404-861-7744 (the Gardening Thyme / Towne Lake line). Confirm the correct DMS number.
+- "Custom SaaS tools": old FAQ claimed it; dropped because it isn't in Andrew's stated offering. Add back only if real.
+
+High-intent questions NOT added yet because they need Andrew's answer (don't guess policy):
+- "Do I own my website, content, and domain after it's built?" (ownership/lock-in terms)
+- "What platform will you build on (WordPress / custom)?"
+- "Do you offer hosting, domains, and email setup?"
+- "Do you run Google / social media ads (paid advertising)?" (service-scope: confirm offered, or clarify DMS focuses on organic)
+- "Do you require a long-term contract or monthly retainer?"
 */
