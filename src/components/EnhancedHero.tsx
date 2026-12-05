@@ -57,30 +57,23 @@ const EnhancedHero = () => {
                 className="text-base sm:text-lg md:text-xl lg:text-2xl text-white font-figtree font-medium mb-4 md:mb-6 leading-relaxed text-center"
                 style={{ textShadow: '0 1px 3px rgba(0, 0, 0, 0.3)' }}
               >
-                Smart Digital Strategies That Drive Growth
+                Websites, SEO, and marketing that get you found locally and turn visitors into customers &mdash; strategy and build from one Marietta team.
               </h2>
-              
-              <h3 
-                className="text-sm sm:text-base md:text-lg text-accent font-figtree text-center mb-6 md:mb-8"
-                style={{ textShadow: '0 1px 2px rgba(0, 0, 0, 0.2)' }}
-              >
-                Scroll down to learn more!
-              </h3>
-              
+
               <div className="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
                 <Link 
                   href="/contact" 
                   className="px-6 py-3 sm:px-8 sm:py-4 font-medium font-figtree rounded-full transition-all duration-200 transform hover:scale-105 shadow-button hover:shadow-button-hover bg-accent text-white hover:bg-light-accent hover:text-white flex flex-col items-center text-sm sm:text-base"
                 >
-                  <span>Schedule Your</span>
+                  <span>Book a Free</span>
                   <span>Consultation</span>
                 </Link>
                 <Link 
                   href="/services" 
                   className="px-6 py-3 sm:px-8 sm:py-4 font-medium font-figtree rounded-full transition-all duration-200 transform hover:scale-105 shadow-button hover:shadow-button-hover bg-transparent border-2 border-white text-white hover:bg-white hover:text-primary hover:border-white flex flex-col items-center text-sm sm:text-base"
                 >
-                  <span>Here's What We</span>
-                  <span>offer</span>
+                  <span>See Our</span>
+                  <span>Services</span>
                 </Link>
               </div>
             </div>
