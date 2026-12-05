@@ -11,6 +11,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${SITE}`, lastModified: now, changeFrequency: 'weekly', priority: 1.0 },
     { url: `${SITE}/services`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE}/services/web-design`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE}/services/seo`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE}/services/social-media`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE}/services/digital-marketing`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${SITE}/services/photography`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE}/about`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE}/contact`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
