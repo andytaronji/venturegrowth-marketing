@@ -38,6 +38,11 @@ export const faqs: FAQ[] = [
   },
   {
     category: 'General',
+    q: 'Do I have to sign a long-term contract?',
+    a: 'No long-term lock-in. Website projects run on a simple agreement signed by both sides, with a 50% deposit (plus any materials needed) to get started. Ongoing services like SEO, social media, and hosting are month-to-month — you can adjust or stop anytime. We’d rather earn your business every month than trap you in a contract.',
+  },
+  {
+    category: 'General',
     q: 'How do I get started?',
     a: 'Book a free consultation through our contact form. We’ll talk through your goals, look at where you are now, and map out the strategy and next steps — no obligation.',
   },
@@ -137,8 +142,11 @@ RESOLVED by Andrew:
 - Hosting/domains/email: offered as scope-priced add-ons (added to FAQ).
 - Paid ads: both organic and paid depending on budget/goals (added to FAQ).
 
+- Contract/retainer: DECIDED. Builds = contract signed by both parties, 50% deposit of total + 100% of materials
+  to start. Recurring (SEO/social/hosting) = month-to-month, no lock-in, cancel anytime; hosting monthly, scope-based.
+  (Added to FAQ as "Do I have to sign a long-term contract?")
+
 STILL OPEN:
 - Custom SaaS tools: REAL offering, but the existing pages describing it are old and need an honest review/revision
   before the claim goes back into the FAQ. (On the overhaul checklist.)
-- Contract/retainer: Andrew wants to decide after reviewing the industry standard together — no FAQ entry yet.
 */
