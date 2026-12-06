@@ -32,7 +32,7 @@ const OrganizationSchema = () => {
         '@type': 'ContactPoint',
         'telephone': '404-861-7744',
         'contactType': 'customer service',
-        'email': 'infodigitalmosaicstudios@gmail.com',
+        'email': 'services@digitalmosaicstudios.com',
         'availableLanguage': 'English'
       },
       'sameAs': [
