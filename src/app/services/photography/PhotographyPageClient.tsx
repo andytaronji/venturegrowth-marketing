@@ -1,10 +1,6 @@
-'use client';
-
-import { useEffect, useRef } from 'react';
 import Link from 'next/link';
 import PhotographySchema from '@/components/PhotographySchema';
 import EnhancedCTASection from '@/components/EnhancedCTASection';
-import { useGSAPAnimation } from '@/components/GSAPProvider';
 
 /* ─── Data ─── */
 const packages = [
@@ -14,7 +10,7 @@ const packages = [
     duration: '4 Hours On-Site',
     photos: '20 Professionally Edited Photos',
     highlight: false,
-    badge: null,
+    badge: null as string | null,
     features: [
       '4 hours of on-site coverage',
       '20 high-resolution edited photos delivered',
@@ -74,8 +70,8 @@ const packages = [
 const seoFeatures = [
   {
     icon: (
-      <svg xmlns="http://www.w3.org/2000/svg" className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+      <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
       </svg>
     ),
     title: 'SEO-Optimized Filenames',
@@ -83,8 +79,8 @@ const seoFeatures = [
   },
   {
     icon: (
-      <svg xmlns="http://www.w3.org/2000/svg" className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 6h16M4 12h8m-8 6h16" />
+      <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M4 6h16M4 12h8m-8 6h16" />
       </svg>
     ),
     title: 'Alt Tag Copywriting',
@@ -92,8 +88,8 @@ const seoFeatures = [
   },
   {
     icon: (
-      <svg xmlns="http://www.w3.org/2000/svg" className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+      <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
       </svg>
     ),
     title: 'Metadata & EXIF Data',
@@ -101,8 +97,8 @@ const seoFeatures = [
   },
   {
     icon: (
-      <svg xmlns="http://www.w3.org/2000/svg" className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
+      <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M13 10V3L4 14h7v7l9-11h-7z" />
       </svg>
     ),
     title: 'WebP Compression',
@@ -110,357 +106,143 @@ const seoFeatures = [
   },
 ];
 
+const faqs = [
+  { q: "What makes this different from a regular photographer?", a: "We optimize every image for search and speed — keyword filenames, alt tags, clean metadata, and WebP compression — so your photos load fast and can rank in Google Images, not just sit in a gallery." },
+  { q: "How much does a photography session cost?", a: "Packages run from $500 (Starter) to $1,350 (Full Day), each with the full SEO image bundle. We'll confirm the right fit for your needs on a quick call." },
+  { q: "Are the photos ready to use online?", a: "Yes — delivered web-ready and print-ready, WebP-compressed so they load fast without losing quality." },
+  { q: "What areas do you cover?", a: "Marietta, Atlanta, and the metro-Georgia area. Reach out and we'll confirm." },
+  { q: "How do I book?", a: "Pick a package or start with a free consultation — tell us what you need and we'll scope the shoot and timing." },
+];
+
+const faqLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+
 /* ─── Component ─── */
 export default function PhotographyPageClient() {
-  const { gsap } = useGSAPAnimation();
-
-  // Refs for GSAP hero animation
-  const heroTitleRef = useRef<HTMLHeadingElement>(null);
-  const heroDescRef = useRef<HTMLParagraphElement>(null);
-  const heroBadgeRef = useRef<HTMLSpanElement>(null);
-  const heroBreadcrumbRef = useRef<HTMLElement>(null);
-  const heroButtonsRef = useRef<HTMLDivElement>(null);
-
-  // Refs for section pop-in
-  const seoSectionRef = useRef<HTMLElement>(null);
-  const seoCTARef = useRef<HTMLDivElement>(null);
-  const packagesSectionRef = useRef<HTMLElement>(null);
-  const packagesHeaderRef = useRef<HTMLDivElement>(null);
-  const whySectionRef = useRef<HTMLElement>(null);
-  const whyCardRef = useRef<HTMLDivElement>(null);
-
-  /* Hero entrance animation (GSAP) — matches EnhancedServicesHero pattern */
-  useEffect(() => {
-    if (!gsap) return;
-    const els = [heroBreadcrumbRef.current, heroBadgeRef.current, heroTitleRef.current, heroDescRef.current, heroButtonsRef.current].filter(Boolean);
-    gsap.set(els, { opacity: 0, y: 30, scale: 0.97 });
-    gsap.to(els, {
-      opacity: 1,
-      y: 0,
-      scale: 1,
-      duration: 0.75,
-      ease: 'power2.out',
-      stagger: 0.12,
-    });
-  }, [gsap]);
-
-  /* IntersectionObserver pop-in for below-fold sections */
-  useEffect(() => {
-    const observables: Array<{ section: HTMLElement | null; target: HTMLElement | null; delay?: number }> = [
-      { section: seoSectionRef.current, target: seoCTARef.current },
-      { section: packagesSectionRef.current, target: packagesHeaderRef.current },
-      { section: whySectionRef.current, target: whyCardRef.current },
-    ];
-
-    const observers = observables.map(({ section, target }) => {
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting && target) {
-              target.classList.add('is-visible');
-            }
-          });
-        },
-        { threshold: 0.2, rootMargin: '0px 0px -10% 0px' }
-      );
-      if (section) observer.observe(section);
-      return { observer, section };
-    });
-
-    return () => {
-      observers.forEach(({ observer, section }) => {
-        if (section) observer.unobserve(section);
-      });
-    };
-  }, []);
-
   return (
-    <>
+    <main className="bg-white">
       <PhotographySchema />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
 
-      <div className="relative min-h-screen overflow-hidden bg-dark-solid">
-        {/* Ambient background orbs */}
-        <div className="fixed inset-0 pointer-events-none z-0">
-          <div className="absolute top-20 left-20 w-16 h-16 bg-white opacity-3 rounded-full blur-xl" />
-          <div className="absolute bottom-20 right-20 w-24 h-24 bg-accent opacity-8 rounded-full blur-2xl" />
-          <div className="absolute top-1/2 right-1/3 w-12 h-12 bg-white opacity-4 rounded-full blur-lg" />
-          <div className="absolute bottom-1/2 left-1/3 w-20 h-20 bg-light-accent opacity-6 rounded-full blur-xl" />
+      {/* Hero */}
+      <section className="bg-primary text-white">
+        <div className="max-w-4xl mx-auto px-5 py-20 md:py-24 text-center">
+          <span className="inline-block font-figtree text-[11px] font-extrabold tracking-widest uppercase text-white bg-accent px-3 py-1 rounded-md">
+            Photography
+          </span>
+          <h1 className="font-figtree font-black text-3xl md:text-5xl mt-4 tracking-tight leading-tight text-white">
+            Professional photography <span className="text-baby-blue">built for the web</span>
+          </h1>
+          <p className="font-figtree text-base md:text-lg text-blue-100 max-w-2xl mx-auto mt-5">
+            We don&apos;t just take great photos — we optimize every one for search. Alt tags, filenames, metadata, and
+            WebP compression come with every package.
+          </p>
+          <div className="flex flex-wrap gap-3 justify-center mt-7">
+            <a href="#packages" className="font-figtree font-semibold text-sm px-6 py-3 rounded-full bg-accent text-white hover:bg-light-accent transition-colors">
+              View Packages
+            </a>
+            <Link href="/contact" className="font-figtree font-semibold text-sm px-6 py-3 rounded-full border border-white/40 text-white hover:bg-white/10 transition-colors">
+              Book a Consultation
+            </Link>
+          </div>
         </div>
+      </section>
 
-        <div className="relative z-10">
+      <div className="max-w-5xl mx-auto px-5 py-14 md:py-16">
+        {/* Every photo, built to rank */}
+        <section>
+          <h2 className="font-figtree font-black text-2xl md:text-3xl text-primary tracking-tight text-center">Every photo, built to rank</h2>
+          <p className="font-figtree text-sm md:text-base text-gray-600 text-center max-w-xl mx-auto mt-2">
+            The difference: your images are optimized for Google and page speed, not just good-looking.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+            {seoFeatures.map((f) => (
+              <div key={f.title} className="bg-[#f6f9fd] border border-gray-200 rounded-xl p-5">
+                <div className="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 text-accent flex items-center justify-center mb-3">{f.icon}</div>
+                <h3 className="font-figtree font-extrabold text-[15px] text-primary">{f.title}</h3>
+                <p className="font-figtree text-[12.5px] text-gray-600 mt-1.5 leading-relaxed">{f.description}</p>
+              </div>
+            ))}
+          </div>
+        </section>
 
-          {/* ─── HERO ─── */}
-          <section className="relative text-white min-h-screen flex items-center justify-center overflow-hidden">
-            <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
-              <div className="absolute top-20 right-10 w-32 h-32 bg-accent opacity-10 rounded-full blur-2xl" />
-              <div className="absolute bottom-20 left-10 w-40 h-40 bg-light-accent opacity-5 rounded-full blur-3xl" />
-            </div>
-
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-center">
-              <nav ref={heroBreadcrumbRef} aria-label="Breadcrumb" className="flex justify-center mb-8">
-                <ol className="flex items-center space-x-2 text-sm text-white/60 font-figtree">
-                  <li><Link href="/" className="hover:text-white transition-colors duration-200" style={{ color: 'inherit' }}>Home</Link></li>
-                  <li><span className="mx-1">/</span></li>
-                  <li><Link href="/services" className="hover:text-white transition-colors duration-200" style={{ color: 'inherit' }}>Services</Link></li>
-                  <li><span className="mx-1">/</span></li>
-                  <li className="text-white/90">Photography</li>
-                </ol>
-              </nav>
-
-              <span
-                ref={heroBadgeRef}
-                className="inline-block px-4 py-1.5 mb-6 text-xs font-figtree font-semibold tracking-widest uppercase text-accent border border-accent/40 rounded-full bg-accent/10"
+        {/* Packages */}
+        <section id="packages" className="mt-16 scroll-mt-24">
+          <h2 className="font-figtree font-black text-2xl md:text-3xl text-primary tracking-tight text-center">Packages</h2>
+          <p className="font-figtree text-sm md:text-base text-gray-600 text-center max-w-xl mx-auto mt-2">
+            Every package includes the full SEO image-optimization bundle.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-9 items-stretch">
+            {packages.map((p) => (
+              <div
+                key={p.name}
+                className={`relative bg-white rounded-2xl p-6 md:p-7 flex flex-col shadow-lg ${p.highlight ? "border-2 border-accent shadow-[0_12px_34px_-10px_rgba(0,102,204,0.35)]" : "border border-gray-200"}`}
               >
-                New Service
-              </span>
-
-              <h1
-                ref={heroTitleRef}
-                className="font-figtree text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight"
-                style={{ textShadow: '0 2px 4px rgba(0,0,0,0.3)' }}
-              >
-                Professional Photography
-                <span className="block text-accent mt-2">Built for the Web</span>
-              </h1>
-
-              <p
-                ref={heroDescRef}
-                className="text-lg sm:text-xl md:text-2xl text-white font-figtree font-medium max-w-3xl mx-auto leading-relaxed mb-10"
-                style={{ textShadow: '0 1px 3px rgba(0,0,0,0.3)' }}
-              >
-                We don&apos;t just take great photos — we optimize every single one for search engines.
-                Alt tags, filenames, metadata, and compression included in every package.
-              </p>
-
-              <div ref={heroButtonsRef} className="flex flex-col sm:flex-row justify-center items-center gap-4">
-                <a
-                  href="#packages"
-                  className="px-8 py-4 font-figtree font-semibold rounded-full bg-accent text-white hover:bg-light-accent transition-all duration-200 transform hover:scale-105 shadow-button hover:shadow-button-hover text-base"
-                  style={{ color: '#ffffff' }}
-                >
-                  View Packages
-                </a>
+                {p.badge && (
+                  <span className="absolute -top-3 left-1/2 -translate-x-1/2 font-figtree text-[10px] font-extrabold uppercase tracking-wide text-white bg-accent px-3 py-1 rounded-full">
+                    {p.badge}
+                  </span>
+                )}
+                <h3 className="font-figtree font-extrabold text-lg text-primary">{p.name}</h3>
+                <div className="font-figtree font-black text-3xl text-primary mt-1.5 tracking-tight">{p.price}</div>
+                <p className="font-figtree text-[12px] font-semibold text-accent mt-0.5">{p.duration} · {p.photos}</p>
+                <p className="font-figtree text-[12.5px] text-gray-600 mt-2 mb-4">{p.description}</p>
+                <ul className="flex flex-col gap-2 flex-1">
+                  {p.features.map((f) => (
+                    <li key={f} className="relative pl-5 font-figtree text-[13px] text-gray-800">
+                      <span className="absolute left-0 top-1.5 w-2 h-2 rounded-full bg-baby-blue border-2 border-accent" />
+                      {f}
+                    </li>
+                  ))}
+                </ul>
                 <Link
                   href="/contact"
-                  className="px-8 py-4 font-figtree font-semibold rounded-full bg-transparent border-2 border-white text-white hover:bg-white transition-all duration-200 transform hover:scale-105 text-base"
-                  style={{ color: '#ffffff' }}
-                  onMouseEnter={e => (e.currentTarget.style.color = '#1e3a8a')}
-                  onMouseLeave={e => (e.currentTarget.style.color = '#ffffff')}
+                  className={`mt-5 text-center font-figtree font-semibold text-sm py-3 rounded-full transition-colors ${p.highlight ? "bg-accent text-white hover:bg-light-accent" : "border border-accent text-accent hover:bg-accent hover:text-white"}`}
                 >
-                  Book a Consultation
+                  {p.cta}
                 </Link>
               </div>
-            </div>
-          </section>
+            ))}
+          </div>
+        </section>
 
-          {/* ─── SEO FEATURES ─── */}
-          <section ref={seoSectionRef} className="section-padding px-4 sm:px-6 lg:px-8">
-            <div className="max-w-7xl mx-auto">
-              <div
-                ref={seoCTARef}
-                className="bg-white/10 backdrop-blur-sm rounded-xl shadow-luxury overflow-hidden"
-                data-animate="pop-in"
-              >
-                <div className="gradient-border-card-content">
-                  <div className="p-8 md:p-12">
-                    <div className="text-center mb-10">
-                      <h2
-                        className="font-figtree text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4"
-                        style={{ textShadow: '0 2px 4px rgba(0,0,0,0.3)' }}
-                      >
-                        Every Package Includes Full SEO Optimization
-                      </h2>
-                      <p className="text-white font-figtree text-lg max-w-2xl mx-auto" style={{ textShadow: '0 1px 2px rgba(0,0,0,0.2)' }}>
-                        Most photographers hand you raw files. We hand you photos that are already optimized to rank — and to load fast on your website.
-                      </p>
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                      {seoFeatures.map((feature, i) => (
-                        <div
-                          key={i}
-                          className="bg-white/5 border border-white/20 rounded-2xl p-6 hover:bg-white/10 hover:border-accent/50 transition-all duration-300"
-                        >
-                          <div className="text-accent mb-4">{feature.icon}</div>
-                          <h3
-                            className="font-figtree font-semibold text-white text-lg mb-2"
-                            style={{ textShadow: '0 1px 2px rgba(0,0,0,0.2)' }}
-                          >
-                            {feature.title}
-                          </h3>
-                          <p className="font-figtree text-white/80 text-sm leading-relaxed">{feature.description}</p>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
+        {/* Common questions */}
+        <section className="mt-16">
+          <h2 className="font-figtree font-black text-2xl md:text-3xl text-primary tracking-tight text-center">Common questions</h2>
+          <p className="font-figtree text-sm md:text-base text-gray-600 text-center max-w-xl mx-auto mt-2">
+            Short, honest answers — the same questions people ask Google.
+          </p>
+          <div className="flex flex-col gap-3 mt-7 max-w-3xl mx-auto">
+            {faqs.map((f) => (
+              <div key={f.q} className="bg-white border border-gray-200 rounded-xl px-5 py-4 shadow-sm">
+                <h3 className="flex gap-2.5 items-start font-figtree font-extrabold text-base md:text-[17px] text-primary">
+                  <span className="text-accent font-black">Q</span>
+                  {f.q}
+                </h3>
+                <p className="font-figtree text-sm text-gray-700 mt-2 pl-5">{f.a}</p>
               </div>
-            </div>
-          </section>
+            ))}
+          </div>
+        </section>
 
-          {/* ─── PRICING PACKAGES ─── */}
-          <section id="packages" ref={packagesSectionRef} className="section-padding px-4 sm:px-6 lg:px-8">
-            <div className="max-w-7xl mx-auto">
-              <div ref={packagesHeaderRef} data-animate="pop-in">
-                <div className="text-center mb-12">
-                  <h2
-                    className="font-figtree text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4"
-                    style={{ textShadow: '0 2px 4px rgba(0,0,0,0.3)' }}
-                  >
-                    Choose Your Package
-                  </h2>
-                  <p className="text-white font-figtree text-lg max-w-xl mx-auto" style={{ textShadow: '0 1px 2px rgba(0,0,0,0.2)' }}>
-                    Transparent pricing. No hidden fees. SEO optimization included in every tier.
-                  </p>
-                </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
-                  {packages.map((pkg, i) => (
-                    <div
-                      key={i}
-                      className={`relative flex flex-col rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-1 ${
-                        pkg.highlight
-                          ? 'bg-accent border-2 border-accent shadow-2xl md:scale-105'
-                          : 'bg-white/10 backdrop-blur-sm border border-white/20 hover:border-accent/50 shadow-luxury'
-                      }`}
-                    >
-                      {pkg.badge && (
-                        <div className={`text-center py-1.5 text-xs font-figtree font-bold tracking-widest uppercase ${
-                          pkg.highlight ? 'bg-white/20 text-white' : 'bg-accent text-white'
-                        }`}>
-                          {pkg.badge}
-                        </div>
-                      )}
-
-                      <div className="gradient-border-card-content flex-1 flex flex-col">
-                        <div className="p-7 flex flex-col flex-grow">
-                          <div className="mb-5">
-                            <h3
-                              className="font-figtree font-bold text-xl text-white mb-1"
-                              style={{ textShadow: '0 1px 2px rgba(0,0,0,0.2)' }}
-                            >
-                              {pkg.name}
-                            </h3>
-                            <div className="flex items-end gap-1 mb-3">
-                              <span className={`font-figtree font-black text-4xl ${pkg.highlight ? 'text-white' : 'text-accent'}`}>
-                                {pkg.price}
-                              </span>
-                              <span className="font-figtree text-sm mb-1 text-white/60">flat rate</span>
-                            </div>
-                            <div className="flex items-center gap-2 text-sm font-figtree font-medium text-white/70 mb-1">
-                              <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                              </svg>
-                              {pkg.duration}
-                            </div>
-                            <div className="flex items-center gap-2 text-sm font-figtree font-medium text-white/70">
-                              <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                              </svg>
-                              {pkg.photos}
-                            </div>
-                          </div>
-
-                          <p className="font-figtree text-sm leading-relaxed mb-5 text-white/75">{pkg.description}</p>
-
-                          <ul className="space-y-2.5 mb-7 flex-grow">
-                            {pkg.features.map((feature, j) => (
-                              <li key={j} className="flex items-start gap-2.5">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  className={`h-4 w-4 mt-0.5 flex-shrink-0 ${pkg.highlight ? 'text-white' : 'text-accent'}`}
-                                  viewBox="0 0 20 20"
-                                  fill="currentColor"
-                                >
-                                  <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                                </svg>
-                                <span className="font-figtree text-sm text-white/85">{feature}</span>
-                              </li>
-                            ))}
-                          </ul>
-
-                          <Link
-                            href="/contact"
-                            className={`block text-center px-6 py-3.5 font-figtree font-semibold rounded-full transition-all duration-200 transform hover:scale-105 text-sm shadow-button hover:shadow-button-hover ${
-                              pkg.highlight
-                                ? 'bg-white hover:bg-white/90'
-                                : 'bg-accent hover:bg-light-accent'
-                            }`}
-                            style={{ color: pkg.highlight ? '#0066CC' : '#ffffff' }}
-                            onMouseEnter={e => { e.currentTarget.style.color = pkg.highlight ? '#0066CC' : '#ffffff'; }}
-                            onMouseLeave={e => { e.currentTarget.style.color = pkg.highlight ? '#0066CC' : '#ffffff'; }}
-                          >
-                            {pkg.cta}
-                          </Link>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                <p className="text-center text-white/40 font-figtree text-sm mt-8">
-                  All packages include travel within metro Atlanta. Additional travel fees may apply outside the Atlanta metro area.{' '}
-                  <Link href="/contact" style={{ color: 'var(--accent)' }}>Contact us for a custom quote.</Link>
-                </p>
-              </div>
-            </div>
-          </section>
-
-          {/* WHY PHOTOS + SEO */}
-          <section ref={whySectionRef} className="section-padding px-4 sm:px-6 lg:px-8">
-            <div className="max-w-5xl mx-auto">
-              <div
-                ref={whyCardRef}
-                className="bg-white/10 backdrop-blur-sm rounded-xl shadow-luxury overflow-hidden"
-                data-animate="pop-in"
-              >
-                <div className="gradient-border-card-content">
-                  <div className="p-8 md:p-12">
-                    <div className="grid md:grid-cols-2 gap-10 items-center">
-                      <div>
-                        <h2 className="font-figtree text-2xl sm:text-3xl font-bold text-white mb-5" style={{ textShadow: '0 2px 4px rgba(0,0,0,0.3)' }}>
-                          Why Photos + SEO Together?
-                        </h2>
-                        <p className="text-white/80 font-figtree text-base leading-relaxed mb-4">
-                          A beautiful photo that is not optimized is invisible to search engines. Most businesses pay a photographer, then hire an SEO specialist separately — and even then, image optimization is often skipped.
-                        </p>
-                        <p className="text-white/80 font-figtree text-base leading-relaxed mb-4">
-                          We bundle both into one seamless workflow. Your photos arrive ready to publish — with keyword-optimized filenames, descriptive alt tags, embedded metadata, and compressed file sizes that protect your Lighthouse scores.
-                        </p>
-                        <p className="text-white/80 font-figtree text-base leading-relaxed">
-                          The result: faster pages, better rankings, and imagery that works as hard as you do.
-                        </p>
-                      </div>
-                      <div className="grid grid-cols-2 gap-4">
-                        {[
-                          { stat: '20+', label: 'Photos — Starter' },
-                          { stat: '40+', label: 'Photos — Growth' },
-                          { stat: '100%', label: 'SEO Optimized' },
-                          { stat: 'WebP', label: 'Next-Gen Format' },
-                        ].map((item, i) => (
-                          <div key={i} className="bg-white/5 border border-white/20 rounded-2xl p-5 text-center hover:bg-white/10 transition-all duration-300">
-                            <div className="font-figtree font-black text-3xl text-accent mb-1">{item.stat}</div>
-                            <div className="font-figtree text-xs text-white/60 font-medium uppercase tracking-wider">{item.label}</div>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          <EnhancedCTASection
-            title="Ready to Elevate Your Brand's Photography?"
-            description="On-site, professional, and SEO-optimized from day one. Serving Atlanta, Marietta, and all of Georgia. Book your free consultation to get started."
-            buttons={[
-              { text: 'Book Your Session', href: '/contact', variant: 'primary' },
-              { text: 'See All Services', href: '/services', variant: 'secondary' },
-            ]}
-          />
-        </div>
+        {/* Local */}
+        <section className="mt-14 bg-[#f6f9fd] border border-gray-200 rounded-xl px-6 py-6 text-center">
+          <p className="font-figtree font-bold text-primary">Serving Marietta, Atlanta &amp; metro Georgia</p>
+          <p className="font-figtree text-sm text-gray-600 mt-1">Woodstock, Kennesaw, Roswell, Alpharetta, Canton, Smyrna — and beyond.</p>
+        </section>
       </div>
-    </>
+
+      <EnhancedCTASection
+        title="Photos that work as hard as your website"
+        description="Professional imagery, optimized to rank. Pick a package or book a free consultation."
+        buttons={[
+          { text: "Book a Consultation", href: "/contact", variant: "primary" },
+          { text: "See Our Work", href: "/work", variant: "secondary" },
+        ]}
+      />
+    </main>
   );
 }
