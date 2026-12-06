@@ -58,7 +58,7 @@ export default function FAQPage() {
           {/* Hero */}
           <section className="text-white">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 text-center">
-              <h1 className="font-figtree text-4xl md:text-5xl font-bold">
+              <h1 className="font-figtree text-4xl md:text-5xl font-bold text-white">
                 Frequently Asked <span className="text-accent">Questions</span>
               </h1>
               <p className="font-figtree text-lg md:text-xl text-white/85 mt-5 max-w-2xl mx-auto leading-relaxed">
