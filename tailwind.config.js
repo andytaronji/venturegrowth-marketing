@@ -72,6 +72,8 @@ module.exports = {
         'card-hover': '0 8px 25px rgba(0, 0, 0, 0.12), 0 3px 6px rgba(0, 0, 0, 0.15)',
         'button': '0 2px 4px rgba(0, 0, 0, 0.1)',
         'button-hover': '0 4px 8px rgba(0, 0, 0, 0.15)',
+        'subtle': '0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.08)',
+        'medium': '0 4px 12px rgba(0, 0, 0, 0.10), 0 2px 4px rgba(0, 0, 0, 0.08)',
         'luxury': '0 4px 20px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.1)',
         'luxury-hover': '0 8px 30px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.15)',
         'luxury-inset': 'inset 0 1px 3px rgba(0, 0, 0, 0.1)',

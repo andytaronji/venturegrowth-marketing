@@ -112,7 +112,7 @@ const WhyChooseUsSection = () => {
   return (
     <section 
       ref={sectionRef}
-      className="section-padding bg-luxury-navy bg-opacity-10"
+      className="section-padding bg-primary/5"
     >
       <div className="max-w-7xl mx-auto container-padding">
         <div ref={headerRef} className="section-header animate-header text-center mb-12 md:mb-16">

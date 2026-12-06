@@ -51,7 +51,7 @@ export default function CookieConsent() {
       aria-label="Cookie consent"
       className="fixed bottom-0 left-0 right-0 z-[60] px-4 pb-4 sm:px-6 sm:pb-6 pointer-events-none"
     >
-      <div className="pointer-events-auto max-w-4xl mx-auto bg-dark-solid/95 backdrop-blur-md border border-white/15 rounded-2xl shadow-luxury p-5 sm:p-6 flex flex-col md:flex-row md:items-center gap-4">
+      <div className="pointer-events-auto max-w-4xl mx-auto bg-dark-solid backdrop-blur-md border border-white/15 rounded-2xl shadow-luxury p-5 sm:p-6 flex flex-col md:flex-row md:items-center gap-4">
         <p className="font-figtree text-sm sm:text-[15px] text-white/85 leading-relaxed flex-1">
           We use cookies to understand how our site is used and to improve it. You can accept analytics cookies
           or keep only what&apos;s necessary.{' '}
