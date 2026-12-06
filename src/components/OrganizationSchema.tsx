@@ -13,7 +13,7 @@ const OrganizationSchema = () => {
       'alternateName': 'Digital Mosaic',
       'url': 'https://www.digitalmosaicstudios.com',
       'logo': 'https://www.digitalmosaicstudios.com/dms-logo.png',
-      'description': 'Premium web design, custom SaaS tools, and data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.',
+      'description': 'Premium web design, custom automation, and data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.',
       'foundingDate': '2020',
       'founders': [
         {

@@ -61,10 +61,11 @@ const EnhancedCTASection = ({
     <section ref={sectionRef} className="section-padding">
       <div className="max-w-7xl mx-auto container-padding">
         <div className="text-center">
-          <div 
+          <div
             ref={ctaRef}
-            className="bg-white/10 backdrop-blur-sm rounded-xl shadow-luxury overflow-hidden mx-auto"
+            className="rounded-xl shadow-luxury overflow-hidden mx-auto border border-white/10"
             data-animate="pop-in"
+            style={{ background: 'linear-gradient(135deg, #1b2a4a 0%, #0f1a33 100%)', backgroundColor: '#0f1a33' }}
           >
             <div className="gradient-border-card-content">
               <div className="p-8 md:p-10">

@@ -2,7 +2,7 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'MarketingAgency',
   'name': 'Digital Mosaic Studios',
-  'description': 'Premium web design, custom SaaS tools, and data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.',
+  'description': 'Premium web design, custom automation, and data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.',
   'url': 'https://www.digitalmosaicstudios.com',
   'logo': 'https://www.digitalmosaicstudios.com/dms-logo.png',
   'image': 'https://www.digitalmosaicstudios.com/og-image.png',
@@ -65,8 +65,8 @@ const schema = {
         '@type': 'Offer',
         'itemOffered': {
           '@type': 'Service',
-          'name': 'Custom SaaS Tools',
-          'description': 'Custom SaaS tools built for startups, small businesses, and growing companies to automate workflows and gain competitive advantages.',
+          'name': 'Custom Automation',
+          'description': 'Custom automation systems built for startups, small businesses, and growing companies to automate workflows and gain competitive advantages.',
         },
       },
       {
