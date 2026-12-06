@@ -10,7 +10,7 @@ const ServicesSchema = () => {
       '@context': 'https://schema.org',
       '@type': 'Service',
       'name': 'Digital Marketing and Web Design Services',
-      'description': 'Custom web design, SaaS development & marketing consulting services. Serving Atlanta, Marietta, Roswell & Alpharetta businesses.',
+      'description': 'Custom web design, custom automation & marketing consulting services. Serving Atlanta, Marietta, Roswell & Alpharetta businesses.',
       'provider': {
         '@type': 'Organization',
         'name': 'Digital Mosaic Studios',
@@ -46,7 +46,7 @@ const ServicesSchema = () => {
             '@type': 'Offer',
             'itemOffered': {
               '@type': 'Service',
-              'name': 'Custom SaaS Tools',
+              'name': 'Custom Automation',
               'description': 'Take control and dominate your industry with custom tools built specifically to your industry and service offerings.',
               'category': 'Software Development'
             }

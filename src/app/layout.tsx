@@ -14,8 +14,8 @@ import CookieConsent from "@/components/CookieConsent";
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.digitalmosaicstudios.com'),
   title: "Luxury Marketing Solutions for Small Businesses & Startups | Digital Mosaic Studios",
-  description: "Premium web design, custom SaaS tools & data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.",
-  keywords: "small business marketing Atlanta, startup marketing consulting, small business web design Georgia, startup growth marketing, small business digital marketing, Atlanta startup consulting, premium marketing solutions, custom SaaS tools, data-driven marketing",
+  description: "Premium web design, custom automation & data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.",
+  keywords: "small business marketing Atlanta, startup marketing consulting, small business web design Georgia, startup growth marketing, small business digital marketing, Atlanta startup consulting, premium marketing solutions, custom automation, data-driven marketing",
   icons: {
     icon: [
       { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://www.digitalmosaicstudios.com/',
     title: 'Luxury Marketing Solutions for Small Businesses & Startups | Digital Mosaic Studios',
-    description: 'Premium web design, custom SaaS tools & data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.',
+    description: 'Premium web design, custom automation & data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.',
     siteName: 'Digital Mosaic Studios',
     images: [
       {
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Luxury Marketing Solutions for Small Businesses & Startups | Digital Mosaic Studios',
-    description: 'Premium web design, custom SaaS tools & data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.',
+    description: 'Premium web design, custom automation & data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.',
     images: ['https://www.digitalmosaicstudios.com/og-image.png'],
   },
   alternates: {
