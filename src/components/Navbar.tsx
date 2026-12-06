@@ -58,6 +58,9 @@ const Navbar = () => {
             <Link href="/services" className="text-sm font-figtree font-medium text-white hover:text-bg-primary transition-colors duration-200">
               Services
             </Link>
+            <Link href="/work" className="text-sm font-figtree font-medium text-white hover:text-bg-primary transition-colors duration-200">
+              Our Work
+            </Link>
             <Link href="/services/photography" className="text-sm font-figtree font-medium text-white hover:text-bg-primary transition-colors duration-200">
               Photography
             </Link>
@@ -135,6 +138,13 @@ const Navbar = () => {
             onClick={() => setIsMenuOpen(false)}
           >
             Services
+          </Link>
+          <Link
+            href="/work"
+            className="block px-3 py-2 text-base font-figtree font-medium text-white hover:text-bg-primary transition-colors duration-200"
+            onClick={() => setIsMenuOpen(false)}
+          >
+            Our Work
           </Link>
           <Link
             href="/services/photography"
