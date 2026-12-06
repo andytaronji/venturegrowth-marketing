@@ -165,7 +165,18 @@ const ContactForm = () => {
             'send_to': 'AW-17079402860/QG_OCM67oeQaEOyCjNA_'
           });
         }
-        
+
+        // GA4 lead event (property G-8ZZWWGRYWN) — standard "generate_lead".
+        // Consent Mode gates this automatically: it only sends if the visitor
+        // accepted analytics cookies on the banner.
+        if (typeof window !== 'undefined' && window.gtag) {
+          window.gtag('event', 'generate_lead', {
+            send_to: 'G-8ZZWWGRYWN',
+            form_name: 'contact',
+            page_location: typeof window !== 'undefined' ? window.location.href : undefined,
+          });
+        }
+
         // Backup method: Helper function
         if (typeof window !== 'undefined' && window.gtagReportConversion) {
           window.gtagReportConversion();

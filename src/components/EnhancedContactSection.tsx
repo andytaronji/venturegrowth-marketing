@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import CalendlyWidget from './CalendlyWidget';
+import ContactForm from './ContactForm';
 
 interface EnhancedContactSectionProps {
   title?: string;
@@ -121,9 +121,9 @@ const EnhancedContactSection = ({
             </div>
           </div>
           
-          {/* Calendly Booking Widget */}
+          {/* Contact form */}
           <div className="lg:col-span-2">
-            <CalendlyWidget />
+            <ContactForm />
           </div>
         </div>
       </div>
