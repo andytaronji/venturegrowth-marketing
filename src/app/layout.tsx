@@ -12,6 +12,7 @@ import CookieConsent from "@/components/CookieConsent";
 // Roboto removed to reduce bundle size - using system fonts as fallback
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://www.digitalmosaicstudios.com'),
   title: "Luxury Marketing Solutions for Small Businesses & Startups | Digital Mosaic Studios",
   description: "Premium web design, custom SaaS tools & data-driven marketing for startups, small businesses, and growing companies in Atlanta, Georgia, and nationwide.",
   keywords: "small business marketing Atlanta, startup marketing consulting, small business web design Georgia, startup growth marketing, small business digital marketing, Atlanta startup consulting, premium marketing solutions, custom SaaS tools, data-driven marketing",
