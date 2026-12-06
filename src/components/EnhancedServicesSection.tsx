@@ -72,7 +72,7 @@ const EnhancedServicesSection = () => {
     {
       id: 'digital-channel-strategy',
       title: 'Digital Channel Strategy',
-      description: 'Supercharge your operations with bespoke SaaS solutions. We build tools that automate repetitive tasks, streamline lead tracking, and deliver powerful insights—customized for your industry and business model.',
+      description: 'Supercharge your operations with bespoke automation solutions. We build tools that automate repetitive tasks, streamline lead tracking, and deliver powerful insights—customized for your industry and business model.',
       industries: ['Automation', 'Lead Tracking', 'Custom Dashboards'],
       perfectFor: 'Startups scaling fast, businesses juggling multiple channels, or teams seeking a competitive edge through automation.'
     },

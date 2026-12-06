@@ -146,7 +146,8 @@ RESOLVED by Andrew:
   to start. Recurring (SEO/social/hosting) = month-to-month, no lock-in, cancel anytime; hosting monthly, scope-based.
   (Added to FAQ as "Do I have to sign a long-term contract?")
 
-STILL OPEN:
-- Custom SaaS tools: REAL offering, but the existing pages describing it are old and need an honest review/revision
-  before the claim goes back into the FAQ. (On the overhaul checklist.)
+RESOLVED (Dec 6):
+- Custom automation (formerly "Custom SaaS tools"): REAL offering, now presented honestly on /services + /work as
+  "Custom Automation" (subscription systems we build + run for clients); internals kept private. Naming aligned
+  across footers, schema and metadata. Dead ReviewSchema.tsx (fabricated reviews) deleted.
 */

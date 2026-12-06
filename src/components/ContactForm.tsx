@@ -309,7 +309,7 @@ const ContactForm = () => {
                 <option value="Startup Growth Consultation">Startup Growth Consultation</option>
                 <option value="Small Business Marketing Audit">Small Business Marketing Audit</option>
                 <option value="Marketing Consultations">Marketing Consultations</option>
-                <option value="Custom SaaS Tools">Custom SaaS Tools</option>
+                <option value="Custom Automation">Custom Automation</option>
                 <option value="Web Design">Web Design</option>
                 <option value="Analytics & Insights">Analytics & Insights</option>
                 <option value="AI Prompting Lessons">AI Prompting Lessons</option>
