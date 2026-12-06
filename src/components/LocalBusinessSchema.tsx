@@ -7,7 +7,7 @@ const schema = {
   'logo': 'https://www.digitalmosaicstudios.com/dms-logo.png',
   'image': 'https://www.digitalmosaicstudios.com/og-image.png',
   'telephone': '404-861-7744',
-  'email': 'infodigitalmosaicstudios@gmail.com',
+  'email': 'services@digitalmosaicstudios.com',
   'address': {
     '@type': 'PostalAddress',
     'streetAddress': 'Marietta',

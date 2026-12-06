@@ -75,7 +75,7 @@ const jsonLd = {
     name: "Digital Mosaic Studios",
     url: "https://www.digitalmosaicstudios.com",
     telephone: "404-861-7744",
-    email: "infodigitalmosaicstudios@gmail.com",
+    email: "services@digitalmosaicstudios.com",
     areaServed: [
       { "@type": "City", name: "Atlanta" },
       { "@type": "City", name: "Marietta" },

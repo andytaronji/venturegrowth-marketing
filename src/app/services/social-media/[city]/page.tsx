@@ -43,7 +43,7 @@ export default function Page({ params }: { params: { city: string } }) {
       name: "Digital Mosaic Studios",
       url: SITE,
       telephone: "404-861-7744",
-      email: "infodigitalmosaicstudios@gmail.com",
+      email: "services@digitalmosaicstudios.com",
     },
     areaServed: [
       { "@type": "City", name: `${city.name}, GA` },
