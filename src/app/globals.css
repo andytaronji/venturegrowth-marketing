@@ -781,6 +781,23 @@
     transform: translateY(0);
   }
 
+  /* ── Premium: content visible on load (no hide-until-scroll voids) ──
+     The scroll-reveal system hid content with opacity:0 until an
+     IntersectionObserver fired — on fast desktop scroll that left big
+     empty sections. Mobile already forced everything visible; this does
+     the same on every viewport for a dense, confident layout. */
+  [data-animate="pop-in"],
+  .animate-header,
+  .animate-card,
+  .animate-blog-card,
+  .animate-slide-up,
+  .animate-image-reveal,
+  .animate-button {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+  }
+
   /* Higher-contrast accent text on dark backgrounds (WCAG AA — 7.5:1 on #101014) */
   .bg-dark-solid .text-accent,
   [class*="bg-dark"] .text-accent {

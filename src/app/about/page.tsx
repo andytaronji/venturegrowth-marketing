@@ -145,18 +145,18 @@ export default function AboutPage() {
               </div>
               
               <div className="text-center mt-12 animate-card">
-                <div className="bg-luxury-gold bg-opacity-10 rounded-xl p-6 max-w-2xl mx-auto border border-luxury-gold border-opacity-30">
+                <div className="bg-accent bg-opacity-10 rounded-xl p-6 max-w-2xl mx-auto border border-accent border-opacity-30">
                   <div className="grid grid-cols-3 gap-6">
                     <div className="text-center">
-                      <div className="text-luxury-gold font-bold text-2xl font-figtree">3x</div>
+                      <div className="text-accent font-bold text-2xl font-figtree">3x</div>
                       <div className="text-white text-sm font-figtree">Demo Signups</div>
                     </div>
                     <div className="text-center">
-                      <div className="text-luxury-gold font-bold text-2xl font-figtree">40%</div>
+                      <div className="text-accent font-bold text-2xl font-figtree">40%</div>
                       <div className="text-white text-sm font-figtree">Sales Growth</div>
                     </div>
                     <div className="text-center">
-                      <div className="text-luxury-gold font-bold text-2xl font-figtree">60 Days</div>
+                      <div className="text-accent font-bold text-2xl font-figtree">60 Days</div>
                       <div className="text-white text-sm font-figtree">Double Leads</div>
                     </div>
                   </div>
