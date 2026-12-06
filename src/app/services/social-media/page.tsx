@@ -61,6 +61,13 @@ const content: ServiceContent = {
   ctaTitle: "Ready to Show Up Consistently?",
   ctaDescription:
     "Original, on-brand content aimed at your local audience. Serving Marietta, Atlanta, and all of Georgia. Book a free consultation to find the right package.",
+  faqs: [
+    { q: "What is included in social media management?", a: "Packages start with a set number of original posts created and delivered for you each month (about one a week) and scale up to full account management where we handle posting and engagement. We confirm the right fit on a call." },
+    { q: "Do you create the content, or do I?", a: "We do — original posts, on-brand graphics, and captions written for you. You just approve. If you have photos or ideas, we will use them." },
+    { q: "Which platforms do you cover?", a: "The ones that actually fit your business and audience — commonly Instagram, Facebook, and others. We focus effort where your customers are, not everywhere at once." },
+    { q: "Is it a long-term contract?", a: "No — social media is month-to-month. Adjust or stop anytime." },
+    { q: "How much does social media cost?", a: "It depends on the package — from a set number of posts per month up to full management. We confirm pricing for your needs on a quick free call." },
+  ],
 };
 
 const jsonLd = {

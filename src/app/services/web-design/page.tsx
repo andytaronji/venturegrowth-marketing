@@ -62,6 +62,14 @@ const content: ServiceContent = {
   ctaTitle: "Ready for a Website That Works as Hard as You Do?",
   ctaDescription:
     "Fast, findable, and built around your customers. Serving Marietta, Atlanta, and all of Georgia. Book a free consultation to scope your project.",
+  faqs: [
+    { q: "How much does a website cost?", a: "Websites are priced per page and by complexity — a simple static page costs less than a dynamic one with booking, forms, or custom features. We scope the exact price on a quick free call, so you only pay for what your business needs." },
+    { q: "How long does it take to build?", a: "A focused small-business site can come together in about a week; larger or more custom builds take longer. We set a clear timeline for your project during the free consultation." },
+    { q: "What do you build websites with?", a: "Next.js and React — modern, fast, and maintainable. Clean code that loads quickly, works great on mobile, and that search engines reward." },
+    { q: "Do I have to sign a long-term contract?", a: "No long-term lock-in. Builds run on a simple agreement with a 50% deposit (plus any materials) to start. Ongoing services like hosting or SEO are month-to-month — adjust or stop anytime." },
+    { q: "Will my site actually show up on Google?", a: "Yes — SEO is built in from day one (clean structure, metadata, schema), and we can add local pages so you show up for the towns and services you want. SEO compounds over roughly three to six months." },
+  ],
+  visual: { src: "/work/towne-lake.jpg", alt: "Website designed and built by Digital Mosaic Studios", caption: "A site we designed & built — Towne Lake Grounds Co." },
 };
 
 const jsonLd = {

@@ -60,6 +60,13 @@ const content: ServiceContent = {
   ctaTitle: "Ready for Marketing With a Plan Behind It?",
   ctaDescription:
     "One roadmap, one team, every channel pulling together. Serving Marietta, Atlanta, and all of Georgia. Book a free consultation to map it out.",
+  faqs: [
+    { q: "What does digital marketing include?", a: "A profit-first strategy plus the channels that fit — most often Google Ads built around keywords with proven search volume, paired with tracking so you can see what is working." },
+    { q: "How much should I budget for ads?", a: "Enough to test real demand without overspending — we decide with a profit-first lens and scope a budget to your goals on a call. You control the spend." },
+    { q: "Do you manage Google Ads for me?", a: "Yes — keyword research (every term checked for real search volume), campaign setup, and ongoing management, all tied to profitable outcomes." },
+    { q: "How do you measure results?", a: "Analytics and conversion tracking — so we judge campaigns on real leads and actions, not vanity metrics." },
+    { q: "Is it a long-term contract?", a: "No — month-to-month. Adjust or stop anytime." },
+  ],
 };
 
 const jsonLd = {

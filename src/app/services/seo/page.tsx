@@ -60,6 +60,14 @@ const content: ServiceContent = {
   ctaTitle: "Ready to Get Found by the Right Customers?",
   ctaDescription:
     "Local SEO and AEO built to win the searches that actually bring you business. Serving Marietta, Atlanta, and all of Georgia. Book a free consultation.",
+  faqs: [
+    { q: "How long until SEO starts working?", a: "SEO compounds over months, not days — most sites see meaningful movement over roughly three to six months as pages get indexed and authority builds. Lower-competition local terms move faster. No one can honestly guarantee specific rankings." },
+    { q: "What does local SEO include?", a: "Service-plus-city pages targeting real local demand, a complete and optimized Google Business Profile for the map pack, and technical SEO — site speed, clean structure, and schema." },
+    { q: "Do you guarantee first-page rankings?", a: "No — and be cautious of anyone who does. We prioritize the winnable local searches first so progress shows up sooner, and we build durable authority rather than chasing shortcuts." },
+    { q: "Is SEO a long-term contract?", a: "No. SEO is month-to-month — you can adjust or stop anytime. We would rather earn your business each month than lock you in." },
+    { q: "SEO or Google Ads — which do I need?", a: "Ads bring traffic immediately but stop when you stop paying; SEO builds compounding, long-term visibility. Many businesses start with ads for quick leads while SEO grows. We will help you decide on a call." },
+  ],
+  visual: { src: "/work/novelli.jpg", alt: "Client site Digital Mosaic Studios optimizes for search", caption: "A client site we build and optimize to rank" },
 };
 
 const jsonLd = {
