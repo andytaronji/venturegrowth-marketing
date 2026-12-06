@@ -39,6 +39,7 @@ export default function HeroVisual({ className = '' }: { className?: string }) {
         <BrowserFrame
           src="/work/towne-lake.jpg"
           className="absolute bottom-[11%] left-[5%] z-10 w-[64%]"
+          priority
         />
       </div>
     </div>

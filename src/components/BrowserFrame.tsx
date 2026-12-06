@@ -7,10 +7,12 @@ export default function BrowserFrame({
   src,
   alt = 'Website designed and built by Digital Mosaic Studios',
   className = '',
+  priority = false,
 }: {
   src: string;
   alt?: string;
   className?: string;
+  priority?: boolean;
 }) {
   return (
     <div
@@ -28,6 +30,7 @@ export default function BrowserFrame({
           fill
           sizes="(max-width: 768px) 90vw, 40vw"
           className="object-cover object-top"
+          priority={priority}
         />
       </div>
     </div>
