@@ -5,9 +5,9 @@ import EnhancedCTASection from "@/components/EnhancedCTASection";
 export const metadata: Metadata = {
   title: "Our Work | Websites We've Designed & Built | Digital Mosaic Studios",
   description:
-    "A look at websites Digital Mosaic Studios has designed and built for real businesses across Georgia and beyond — custom design, local SEO, and lead capture.",
+    "A look at websites Digital Mosaic Studios has designed and built for real businesses across Georgia and beyond — plus the custom marketing automation and AI systems we build.",
   keywords:
-    "digital mosaic studios portfolio, web design portfolio atlanta, websites built marietta, small business website examples georgia",
+    "digital mosaic studios portfolio, web design portfolio atlanta, websites built marietta, marketing automation, ai outreach, custom software atlanta",
   alternates: { canonical: "https://www.digitalmosaicstudios.com/work" },
   openGraph: {
     type: "website",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     url: "https://www.digitalmosaicstudios.com/work",
     title: "Our Work | Digital Mosaic Studios",
     description:
-      "Websites we've designed and built for real businesses — custom design, local SEO, and lead capture.",
+      "Websites we've designed and built for real businesses — plus custom marketing automation and AI systems.",
     siteName: "Digital Mosaic Studios",
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
@@ -83,6 +83,58 @@ const projects: Project[] = [
   },
 ];
 
+interface Offering {
+  category: string;
+  title: string;
+  blurb: string;
+  icon: React.ReactNode;
+}
+
+const offerings: Offering[] = [
+  {
+    category: "Marketing Automation",
+    title: "Email marketing, done for you",
+    blurb:
+      "A managed email marketing system we set up and run for you as a subscription. We handle the setup, the sending, and the personalization so your outreach stays consistent — without you lifting a finger.",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="w-6 h-6">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m3 7 9 6 9-6" />
+      </svg>
+    ),
+  },
+  {
+    category: "AI Outreach",
+    title: "AI voice that books appointments",
+    blurb:
+      "An AI-voice calling system that works your list for you: a compliant dialer, natural voice conversations from your script, live transcription, and booked appointments — so follow-up never slips.",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="w-6 h-6">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+    ),
+  },
+  {
+    category: "Custom Software",
+    title: "Systems built around your business",
+    blurb:
+      "Custom automation tailored to how you actually work — tools that learn and adapt to your customers over time. Scoped to what you need and built to order.",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="w-6 h-6">
+        <rect x="4" y="4" width="16" height="16" rx="2" />
+        <rect x="9" y="9" width="6" height="6" />
+        <path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2" />
+      </svg>
+    ),
+  },
+];
+
+const steps = [
+  { n: "1", t: "Tell us your goal", d: "We learn your business, your offer, and who you're trying to reach." },
+  { n: "2", t: "We build & run it", d: "We set up the system, tailor it to you, and handle the ongoing operation." },
+  { n: "3", t: "You get results", d: "Booked calls, campaigns sent, and automations working in the background." },
+];
+
 export default function WorkPage() {
   return (
     <main className="bg-white">
@@ -93,18 +145,24 @@ export default function WorkPage() {
             Selected Work
           </p>
           <h1 className="font-figtree font-black text-3xl md:text-5xl mt-3 tracking-tight text-white">
-            Websites we&rsquo;ve designed &amp; built
+            Work we&rsquo;ve designed &amp; built
           </h1>
           <p className="font-figtree text-base md:text-lg text-blue-100 max-w-2xl mx-auto mt-5">
-            Real projects for real businesses — strategy, design, build, and local SEO
-            from one Marietta team. Here&rsquo;s a look at a few.
+            Real projects for real businesses — websites, local SEO, and custom automation,
+            all from one Marietta team. Here&rsquo;s a look.
           </p>
         </div>
       </section>
 
-      {/* Projects */}
-      <section className="max-w-6xl mx-auto px-5 py-16 md:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-8">
+      {/* Websites */}
+      <section className="max-w-6xl mx-auto px-5 pt-16 md:pt-20">
+        <h2 className="font-figtree font-extrabold text-2xl md:text-3xl text-primary tracking-tight text-center">
+          Websites we&rsquo;ve built
+        </h2>
+        <p className="font-figtree text-sm md:text-base text-gray-600 text-center max-w-2xl mx-auto mt-3">
+          Custom, fast, search-ready sites — designed, built, and launched in-house.
+        </p>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-8 mt-10">
           {projects.map((p) => (
             <article
               key={p.name}
@@ -123,9 +181,9 @@ export default function WorkPage() {
                 </span>
               </div>
               <div className="p-6 md:p-7 flex flex-col flex-1">
-                <h2 className="font-figtree font-extrabold text-xl text-primary tracking-tight">
+                <h3 className="font-figtree font-extrabold text-xl text-primary tracking-tight">
                   {p.name}
-                </h2>
+                </h3>
                 <p className="font-figtree text-sm text-gray-500 font-semibold mt-0.5">
                   {p.location}
                 </p>
@@ -156,22 +214,55 @@ export default function WorkPage() {
               </div>
             </article>
           ))}
+        </div>
+      </section>
 
-          {/* SaaS — honest placeholder, kept until real assets exist */}
-          <article className="bg-gray-50 border border-dashed border-gray-300 rounded-2xl flex items-center justify-center text-center p-8 md:p-10">
-            <div>
-              <p className="font-figtree text-[11px] font-extrabold tracking-widest uppercase text-gray-600">
-                More work
+      {/* Custom systems & automation */}
+      <section className="max-w-6xl mx-auto px-5 pt-16 md:pt-20">
+        <h2 className="font-figtree font-extrabold text-2xl md:text-3xl text-primary tracking-tight text-center">
+          Custom systems &amp; automation
+        </h2>
+        <p className="font-figtree text-sm md:text-base text-gray-600 text-center max-w-2xl mx-auto mt-3">
+          Beyond websites, we build and run the systems that bring you customers.
+        </p>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+          {offerings.map((o) => (
+            <article
+              key={o.title}
+              className="bg-white border border-gray-200 rounded-2xl p-6 md:p-7 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col"
+            >
+              <div className="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-accent mb-4">
+                {o.icon}
+              </div>
+              <p className="font-figtree text-[11px] font-extrabold tracking-widest uppercase text-accent">
+                {o.category}
               </p>
-              <h2 className="font-figtree font-extrabold text-lg text-primary mt-2">
-                Custom SaaS &amp; automation tools
-              </h2>
-              <p className="font-figtree text-sm text-gray-500 mt-2 max-w-sm mx-auto">
-                Outreach and workflow-automation tools we build for clients. Case studies
-                coming soon.
+              <h3 className="font-figtree font-extrabold text-lg text-primary tracking-tight mt-1">
+                {o.title}
+              </h3>
+              <p className="font-figtree text-sm text-gray-600 mt-2 leading-relaxed">
+                {o.blurb}
               </p>
-            </div>
-          </article>
+            </article>
+          ))}
+        </div>
+
+        {/* How it works — generic, client-facing */}
+        <div className="mt-12 bg-primary rounded-2xl px-6 py-10 md:px-10">
+          <h3 className="font-figtree font-extrabold text-xl md:text-2xl text-white text-center tracking-tight">
+            How it works
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mt-8">
+            {steps.map((s) => (
+              <div key={s.n} className="text-center">
+                <div className="w-11 h-11 mx-auto rounded-full bg-accent text-white font-figtree font-black text-lg flex items-center justify-center">
+                  {s.n}
+                </div>
+                <p className="font-figtree font-bold text-white mt-3">{s.t}</p>
+                <p className="font-figtree text-sm text-blue-100 mt-1">{s.d}</p>
+              </div>
+            ))}
+          </div>
         </div>
 
         <p className="font-figtree text-xs text-gray-600 text-center mt-10 max-w-2xl mx-auto">
@@ -181,8 +272,8 @@ export default function WorkPage() {
       </section>
 
       <EnhancedCTASection
-        title="Want a site like these?"
-        description="We design and build custom websites with local SEO baked in — for Marietta, Atlanta, and beyond. Book a free consultation and let's map out yours."
+        title="Want work like this?"
+        description="We design and build custom websites, automation, and AI systems — for Marietta, Atlanta, and beyond. Book a free consultation and let's map out yours."
         buttons={[
           { text: "Book a Free Consultation", href: "/contact", variant: "primary" },
           { text: "See Our Services", href: "/services", variant: "secondary" },
