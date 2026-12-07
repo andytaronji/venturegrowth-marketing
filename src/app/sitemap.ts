@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/services/digital-marketing`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${SITE}/services/photography`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE}/work`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE}/service-areas`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE}/faq`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE}/about`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE}/contact`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },

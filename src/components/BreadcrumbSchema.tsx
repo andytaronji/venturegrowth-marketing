@@ -36,8 +36,33 @@ const BreadcrumbSchema = () => {
           case 'contact':
             name = 'Contact Us';
             break;
+          case 'service-areas':
+            name = 'Service Areas';
+            break;
+          case 'web-design':
+            name = 'Web Design';
+            break;
+          case 'seo':
+            name = 'SEO';
+            break;
+          case 'social-media':
+            name = 'Social Media';
+            break;
+          case 'digital-marketing':
+            name = 'Digital Marketing';
+            break;
+          case 'faq':
+            name = 'FAQ';
+            break;
+          case 'work':
+            name = 'Our Work';
+            break;
           default:
-            name = segment.charAt(0).toUpperCase() + segment.slice(1);
+            // Title-case the slug and turn hyphens into spaces (e.g. "privacy-policy" -> "Privacy Policy").
+            name = segment
+              .split('-')
+              .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+              .join(' ');
         }
 
         breadcrumbItems.push({

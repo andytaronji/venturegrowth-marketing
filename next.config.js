@@ -56,7 +56,7 @@ const nextConfig = {
           // Permissions Policy - Control browser features
           {
             key: 'Permissions-Policy',
-            value: 'camera=(), microphone=(), geolocation=()'
+            value: 'camera=(), microphone=(), geolocation=(), unload=()'
           }
         ],
       },

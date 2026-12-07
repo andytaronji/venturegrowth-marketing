@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import EnhancedFooter from "@/components/EnhancedFooter";
 import LocalBusinessSchema from "@/components/LocalBusinessSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import SpeculationRules from "@/components/SpeculationRules";
 import { GSAPProvider } from "@/components/GSAPProvider";
 import CookieConsent from "@/components/CookieConsent";
 
@@ -130,6 +131,7 @@ export default function RootLayout({
           `}
         </Script>
         
+        <SpeculationRules />
         <GSAPProvider>
           <LocalBusinessSchema />
           <BreadcrumbSchema />
