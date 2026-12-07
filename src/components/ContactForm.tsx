@@ -102,7 +102,7 @@ const ContactForm = () => {
     }
     
     // Validate form
-    if (!formData.name || !formData.email || !formData.message) {
+    if (!formData.name || !formData.email || !formData.phone || !formData.subject || !formData.message) {
       setFormStatus({
         submitted: true,
         success: false,
@@ -275,7 +275,7 @@ const ContactForm = () => {
             
             <div>
               <label htmlFor="phone" className="block text-primary text-sm font-medium mb-2">
-                Phone Number
+                Phone Number <span className="text-accent">*</span>
               </label>
               <input
                 type="tel"
@@ -284,16 +284,18 @@ const ContactForm = () => {
                 value={formData.phone}
                 onChange={handleChange}
                 className="w-full px-4 py-2 border border-black rounded-md focus:outline-none focus:ring-1 focus:ring-accent focus:border-accent transition-all duration-200 text-black"
+                required
               />
             </div>
             
             <div>
               <label htmlFor="subject" className="block text-primary text-sm font-medium mb-2">
-                Subject
+                Subject <span className="text-accent">*</span>
               </label>
               <select
                 id="subject"
                 name="subject"
+                required
                 value={formData.subject}
                 onChange={handleChange}
                 className="w-full px-4 py-2 border border-black rounded-md focus:outline-none focus:ring-1 focus:ring-accent focus:border-accent transition-all duration-200 bg-white appearance-none text-black"

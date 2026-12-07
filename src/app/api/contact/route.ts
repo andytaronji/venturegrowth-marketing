@@ -60,9 +60,9 @@ export async function POST(request: NextRequest) {
     }
 
     // Validate required fields
-    if (!name || !email || !message) {
+    if (!name || !email || !phone || !subject || !message) {
       return NextResponse.json(
-        { error: 'Name, email, and message are required' },
+        { error: 'Name, email, phone, and subject are required' },
         { status: 400 }
       );
     }
