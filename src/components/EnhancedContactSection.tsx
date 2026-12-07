@@ -6,11 +6,13 @@ import ContactForm from './ContactForm';
 interface EnhancedContactSectionProps {
   title?: string;
   description?: string;
+  headingLevel?: 'h1' | 'h2';
 }
 
 const EnhancedContactSection = ({
   title = "Let's Grow Your Business",
-  description = "All consultations are billed at $100 per hour. Payment is accepted at the beginning of the meeting."
+  description = "All consultations are billed at $100 per hour. Payment is accepted at the beginning of the meeting.",
+  headingLevel = 'h1'
 }: EnhancedContactSectionProps) => {
   const sectionRef = useRef<HTMLElement>(null);
   const headerRef = useRef<HTMLDivElement>(null);
@@ -58,9 +60,15 @@ const EnhancedContactSection = ({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Hero Content */}
         <div ref={headerRef} className="text-center mb-12 md:mb-16 animate-header">
-          <h1 className="font-figtree text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 md:mb-6">
-            {title}
-          </h1>
+          {headingLevel === 'h2' ? (
+            <h2 className="font-figtree text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 md:mb-6">
+              {title}
+            </h2>
+          ) : (
+            <h1 className="font-figtree text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 md:mb-6">
+              {title}
+            </h1>
+          )}
           <p className="text-base sm:text-lg md:text-xl text-white max-w-4xl mx-auto font-figtree leading-relaxed">
             {description}
           </p>
