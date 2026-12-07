@@ -120,7 +120,7 @@ export async function POST(request: NextRequest) {
 
     // Send email using Resend with proper configuration
     const { data, error } = await resend.emails.send({
-      from: 'Digital Mosaic Studios <onboarding@resend.dev>',
+      from: 'Digital Mosaic Studios <services@digitalmosaicstudios.com>',
       to: ['services@digitalmosaicstudios.com'],
       subject: subjectLine,
       html: htmlContent,
