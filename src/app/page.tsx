@@ -9,7 +9,7 @@ import WhyChooseUsSection from "@/components/WhyChooseUsSection";
 import PopInCTASection from "@/components/PopInCTASection";
 import ReadyToJoinCTASection from "@/components/ReadyToJoinCTASection";
 import EnhancedAboutSection from "@/components/EnhancedAboutSection";
-import EnhancedCTASection from "@/components/EnhancedCTASection";
+import EnhancedContactSection from "@/components/EnhancedContactSection";
 import CldImageWrapper from "@/components/CldImageWrapper";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import FAQSchema from "@/components/FAQSchema";
@@ -44,8 +44,10 @@ export default function Home() {
           <PopInCTASection />
           <ReadyToJoinCTASection />
           <EnhancedAboutSection />
-          <EnhancedCTASection 
+          <EnhancedContactSection
+            headingLevel="h2"
             title="Ready to Work With Us?"
+            description="Tell us a bit about your project and we'll get back to you with next steps. Prefer to talk first? Call 404-861-7744."
           />
         </div>
       </div>
