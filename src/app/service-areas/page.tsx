@@ -41,7 +41,7 @@ export default function ServiceAreasPage() {
       {/* Hero */}
       <section className="bg-primary text-white">
         <div className="max-w-5xl mx-auto px-5 py-20 md:py-24 text-center">
-          <p className="font-figtree font-semibold text-sm uppercase tracking-wider text-[#5ba3ff]">Where we work</p>
+          <p className="font-figtree font-semibold text-sm uppercase tracking-wider text-[#89CFF0]">Where we work</p>
           <h1 className="font-figtree font-black text-3xl md:text-5xl mt-3 tracking-tight text-white">
             Service Areas Across Metro Atlanta
           </h1>
