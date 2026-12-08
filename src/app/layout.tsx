@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import SpeculationRules from "@/components/SpeculationRules";
 import { GSAPProvider } from "@/components/GSAPProvider";
 import CookieConsent from "@/components/CookieConsent";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 
 // Montserrat fonts are imported in globals.css via @fontsource
 // Roboto removed to reduce bundle size - using system fonts as fallback
@@ -114,7 +115,9 @@ export default function RootLayout({
             } catch (e) {}
 
             gtag('js', new Date());
-            gtag('config', 'G-8ZZWWGRYWN');
+            // send_page_view:false — pageviews are sent from <GoogleAnalytics> with the
+            // correct, settled page title on every navigation (incl. initial load).
+            gtag('config', 'G-8ZZWWGRYWN', { send_page_view: false });
             gtag('config', 'AW-17079402860');
           `}
         </Script>
@@ -132,6 +135,7 @@ export default function RootLayout({
         </Script>
         
         <SpeculationRules />
+        <GoogleAnalytics />
         <GSAPProvider>
           <LocalBusinessSchema />
           <BreadcrumbSchema />
