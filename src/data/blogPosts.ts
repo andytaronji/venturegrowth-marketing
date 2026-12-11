@@ -27,6 +27,160 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "local-seo-metro-atlanta-map-pack",
+    title: "Local SEO for Metro Atlanta Businesses: How to Show Up in 'Near Me' and Map Pack Searches",
+    excerpt: "When someone in Marietta or Atlanta searches for a service 'near me,' do you show up? Learn how local SEO works and the practical steps that help metro Atlanta businesses rank in Google's map pack.",
+    content: [
+      {
+        type: 'heading',
+        level: 2,
+        text: 'What Is Local SEO, and Why Does It Matter in Metro Atlanta?',
+        keywords: ['local SEO Atlanta', 'local SEO', 'map pack'],
+        id: 'what-is-local-seo'
+      },
+      {
+        type: 'paragraph',
+        text: 'Local SEO is the practice of optimizing your online presence so your business appears when nearby customers search for what you offer. It is the reason one plumber, dentist, or marketing agency shows up in the map results for "near me" searches while a competitor across town does not. In a crowded market like metro Atlanta—where Marietta, Woodstock, Kennesaw, Roswell, and Alpharetta all blend into one busy search landscape—local SEO is often the single biggest factor in whether a small business gets found by the people most likely to become customers.'
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'How Do Customers Actually Find Local Businesses?',
+        keywords: ['near me searches', 'Google search', 'local discovery'],
+        id: 'how-customers-find-you'
+      },
+      {
+        type: 'paragraph',
+        text: 'Most local discovery starts on Google. A customer types something like "web design company near me" or "SEO services Atlanta," and Google returns two things that matter: the map pack (the block of three business listings with a map, pulled from Google Business Profiles) and the organic results below it (the standard blue links to websites). Showing up well means earning a place in both. The map pack wins the fast, ready-to-call searches; strong website pages win the research-stage searches where someone is comparing options.'
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'How Do You Rank in Google\'s Map Pack in Atlanta?',
+        keywords: ['Google map pack', 'Google Business Profile', 'local pack ranking'],
+        id: 'rank-in-map-pack'
+      },
+      {
+        type: 'paragraph',
+        text: 'Google ranks the map pack on three broad signals: relevance (how well your business matches the search), distance (how close you are to the searcher), and prominence (how well-known and trusted your business appears to be). You cannot move your building closer to every customer, but relevance and prominence are both within your control. The steps below are where metro Atlanta businesses see the most return.'
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Claim and Fully Complete Your Google Business Profile',
+        keywords: ['Google Business Profile', 'GBP optimization', 'primary category'],
+        id: 'google-business-profile'
+      },
+      {
+        type: 'paragraph',
+        text: 'Your Google Business Profile is the foundation of local ranking. Claim it, choose the most accurate primary category, and fill in every field: services, service areas, hours, a real description, and current photos. If you serve customers at their location rather than from a storefront, set up your service areas to name the metro Atlanta cities you actually cover. An incomplete profile is one of the most common reasons a capable business stays invisible in the map pack.'
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Keep Your Name, Address, and Phone Consistent Everywhere',
+        keywords: ['NAP consistency', 'local citations', 'business listings'],
+        id: 'nap-consistency'
+      },
+      {
+        type: 'paragraph',
+        text: 'Google cross-checks your business details across the web to confirm you are legitimate. Your business name, address, and phone number (NAP) should match exactly on your website, your Google Business Profile, and every directory or listing you appear in. Even small differences—"St." versus "Street," an old phone number lingering on a directory—can weaken Google\'s confidence and cost you rankings.'
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Earn Genuine Reviews From Local Customers',
+        keywords: ['Google reviews', 'local reviews', 'reputation'],
+        id: 'earn-reviews'
+      },
+      {
+        type: 'paragraph',
+        text: 'Reviews carry steadily more weight in local ranking, and they are persuasive to the humans making the decision. Ask satisfied customers to leave an honest Google review, make it easy with a direct link, and respond to every review you receive—positive or negative. A steady stream of recent, authentic reviews signals to both Google and prospective customers that your business is active and trusted in the community.'
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Do You Need a Separate Page for Each City You Serve?',
+        keywords: ['service area pages', 'local landing pages', 'city pages'],
+        id: 'city-pages'
+      },
+      {
+        type: 'paragraph',
+        text: 'If you genuinely serve several metro Atlanta communities, a dedicated page for each important service-and-city combination can help—but only when each page offers real, specific value. A page about "web design in Marietta" that is identical to your "web design in Roswell" page with the city name swapped can actually hurt you; Google treats thin, near-duplicate pages as low quality. The goal is a page a reader would find genuinely useful even if it were the only page they ever saw.'
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'What Makes a Strong Service-Area Page?',
+        keywords: ['service page content', 'local relevance', 'on-page SEO'],
+        id: 'strong-service-page'
+      },
+      {
+        type: 'list',
+        text: 'A service-area page earns its ranking with real local substance. Strong pages tend to include:',
+        items: [
+          'A unique title, heading, and description naming the specific service and city',
+          'Genuine local detail—neighborhoods served, local considerations, and how you actually work in that area',
+          'Clear answers to the questions customers in that community ask before buying',
+          'Real photos of your work and honest reviews where you have them',
+          'Internal links to your related services so your pages reinforce one another'
+        ]
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'How Does Local Content Help You Show Up in AI Answers?',
+        keywords: ['answer engine optimization', 'AI search', 'AEO'],
+        id: 'ai-answers'
+      },
+      {
+        type: 'paragraph',
+        text: 'Search is no longer only a list of links. AI answer engines—Google\'s AI Overviews, ChatGPT, Perplexity, and others—increasingly answer questions directly and cite the sources they trust. The content that gets cited tends to be structured clearly: a plain question as a heading, followed immediately by a concise, factual answer. Stating who you are, what you do, and where you serve in plain language, consistently across your site, helps these engines understand and quote you. The same clarity that makes a page easy for a human to skim is what makes it easy for an AI engine to cite.'
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'A Practical Local SEO Checklist for Metro Atlanta Businesses',
+        keywords: ['local SEO checklist', 'small business SEO', 'Atlanta marketing'],
+        id: 'local-seo-checklist'
+      },
+      {
+        type: 'list',
+        text: 'If you are starting from scratch, work through these in order:',
+        items: [
+          'Claim and fully complete your Google Business Profile with the right primary category',
+          'Make your name, address, and phone identical across your site and every listing',
+          'Build one strong page per core service, with real local detail for the areas you serve',
+          'Ask happy customers for honest Google reviews and respond to each one',
+          'Structure your pages with clear question-style headings and direct answers',
+          'Keep everything current—hours, photos, services, and seasonal updates'
+        ]
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'The Bottom Line',
+        keywords: ['local SEO strategy', 'metro Atlanta', 'small business growth'],
+        id: 'conclusion'
+      },
+      {
+        type: 'paragraph',
+        text: 'Local SEO is a long game, but it is one small businesses can win. Relevance, consistency, and genuine local substance compound over time into steady visibility in the searches that bring in customers. At Digital Mosaic Studios, we help businesses across Marietta, Atlanta, and the greater metro area build that foundation—clear websites, honest local content, and search presence that holds up over the long term. Start with your Google Business Profile today, and build from there.'
+      }
+    ],
+    seoData: {
+      metaDescription: "A practical guide to local SEO for metro Atlanta businesses: how to rank in Google's map pack and 'near me' searches in Marietta, Atlanta, and nearby cities.",
+      keywords: ["local SEO Atlanta", "local SEO Marietta", "Google map pack", "near me searches", "Google Business Profile", "metro Atlanta SEO", "small business SEO"],
+      focusKeyword: "local SEO Atlanta"
+    },
+    date: "2026-12-10",
+    author: "Digital Mosaic Studios Team",
+    category: "Local Marketing",
+    tags: ["local SEO", "Atlanta", "Marietta", "Google Business Profile", "small business", "map pack"],
+    readTime: "7 min read",
+    image: "/blog/local-business-online.jpg"
+  },
+  {
     id: "digital-marketing-startups-budget",
     title: "Digital Marketing for Startups on a Budget",
     excerpt: "Launching a startup is exciting—but tight budgets can make digital marketing feel overwhelming. Learn how to punch above your weight and attract loyal customers without breaking the bank.",
