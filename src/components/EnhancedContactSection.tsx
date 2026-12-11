@@ -93,7 +93,7 @@ const EnhancedContactSection = ({
                 </div>
                 <div className="ml-4">
                   <h3 className="text-lg font-semibold text-white">Email</h3>
-                  <p className="text-white text-opacity-80 text-sm">services@digitalmosaicstudios.com</p>
+                  <p className="text-white text-opacity-80 text-sm"><a href="mailto:services@digitalmosaicstudios.com" className="hover:text-accent transition-colors duration-200">services@digitalmosaicstudios.com</a></p>
                 </div>
               </div>
               
@@ -107,7 +107,7 @@ const EnhancedContactSection = ({
                 </div>
                 <div className="ml-4">
                   <h3 className="text-lg font-semibold text-white">Phone</h3>
-                  <p className="text-white text-opacity-80 text-sm">404-861-7744</p>
+                  <p className="text-white text-opacity-80 text-sm"><a href="tel:+14048617744" className="hover:text-accent transition-colors duration-200">404-861-7744</a></p>
                 </div>
               </div>
               

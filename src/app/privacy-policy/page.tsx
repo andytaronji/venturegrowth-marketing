@@ -210,8 +210,8 @@ export default function PrivacyPolicyPage() {
               </p>
               <div className="bg-white bg-opacity-90 p-6 rounded-lg border border-gray-200">
                 <p className="text-gray-900 mb-2"><strong>Digital Mosaic Studios</strong></p>
-                <p className="text-gray-700 mb-2">Email: services@digitalmosaicstudios.com</p>
-                <p className="text-gray-700 mb-2">Phone: 404-861-7744</p>
+                <p className="text-gray-700 mb-2">Email: <a href="mailto:services@digitalmosaicstudios.com" className="hover:text-accent transition-colors duration-200">services@digitalmosaicstudios.com</a></p>
+                <p className="text-gray-700 mb-2">Phone: <a href="tel:+14048617744" className="hover:text-accent transition-colors duration-200">404-861-7744</a></p>
                 <p className="text-gray-700">Website: digitalmosaicstudios.com</p>
               </div>
             </div>
