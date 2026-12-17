@@ -20,12 +20,13 @@ const gets = [
   "Whether your business is one of them, and how it's described",
   "The websites and listings each engine pulled its answer from",
   "The first three fixes we'd make, in plain English",
+  "Delivered by email within 3 business days",
 ];
 
 const steps = [
   { t: "Tell us about your business", d: "Your website, your city and the services you most want to be found for." },
   { t: "We ask the AI engines", d: "We write 10 questions the way your customers would ask them and run each one through ChatGPT, Google and Perplexity." },
-  { t: "You get the snapshot by email", d: "A short report of who got named, where you stand and what to fix first. No call required." },
+  { t: "You get the snapshot by email", d: "Within 3 business days: a short report of who got named, where you stand and what to fix first. No call required." },
 ];
 
 const faqs = [

@@ -30,7 +30,7 @@
 
 ## Offers
 
-- [Free AI visibility snapshot](https://www.digitalmosaicstudios.com/ai-visibility-snapshot): we run 10 customer questions through ChatGPT, Google and Perplexity and report who gets named
+- [Free AI visibility snapshot](https://www.digitalmosaicstudios.com/ai-visibility-snapshot): we run 10 customer questions through ChatGPT, Google and Perplexity and email a report within 3 business days
 - AI visibility audit: $300 to $500, credited toward the first month of ongoing work
 
 ## Optional
