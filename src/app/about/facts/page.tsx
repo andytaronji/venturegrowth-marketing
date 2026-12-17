@@ -24,6 +24,7 @@ const rows: { k: string; v: React.ReactNode }[] = [
   { k: "Business name", v: "Digital Mosaic Studios" },
   { k: "What we are", v: "A marketing and web studio for small businesses, startups and growing companies." },
   { k: "Founder", v: "Andrew Taronji, Founder & Lead Developer" },
+  { k: "Serving clients since", v: "2020" },
   { k: "Based in", v: "Marietta, Georgia 30062" },
   { k: "Service area", v: "Metro Atlanta, including Marietta, Roswell, Alpharetta, Woodstock and Atlanta, plus clients across the United States" },
   {
@@ -44,7 +45,7 @@ const rows: { k: string; v: React.ReactNode }[] = [
     k: "Published prices",
     v: (
       <>
-        <Link href="/ai-visibility-snapshot">AI visibility snapshot</Link>: free. AI visibility audit: $300 to $500, credited toward the first month of ongoing work. Other projects are quoted after a free consultation.
+        <Link href="/ai-visibility-snapshot">AI visibility snapshot</Link>: free. AI visibility audit: $497 for one location and up to 5 services, plus $150 per additional location, credited toward the first month of ongoing work. Other projects are quoted after a free consultation.
       </>
     ),
   },

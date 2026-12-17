@@ -15,12 +15,16 @@ function Check() {
 }
 
 export function aeoUrl(page: AeoPage) {
+  if (page.path) return `${SITE}${page.path}`;
   return page.slug ? `${SITE}/services/aeo/${page.slug}` : `${SITE}/services/aeo`;
 }
 
 /** Server-rendered article for the AEO hub and each engine page. */
 export default function AeoArticle({ page }: { page: AeoPage }) {
-  const isHub = page.slug === "";
+  const isIndustry = page.kind === "industry";
+  const isHub = page.slug === "" && !isIndustry;
+  const reviewed = page.reviewed ?? AEO_REVIEWED;
+  const reviewedISO = page.reviewedISO ?? AEO_REVIEWED_ISO;
   const url = aeoUrl(page);
   const others = AEO_PLATFORMS.filter((p) => p.slug !== page.slug);
 
@@ -32,7 +36,7 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
       url,
       name: page.metaTitle,
       description: page.metaDescription,
-      dateModified: AEO_REVIEWED_ISO,
+      dateModified: reviewedISO,
       inLanguage: "en-US",
       isPartOf: { "@type": "WebSite", name: "Digital Mosaic Studios", url: SITE },
       citation: page.sources.map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url })),
@@ -40,7 +44,7 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      name: isHub ? "AI Search Optimization (AEO)" : `AI search optimization for ${page.name}`,
+      name: page.serviceName ?? (isHub ? "AI Search Optimization (AEO)" : `AI search optimization for ${page.name}`),
       serviceType: "AI search optimization",
       description: page.metaDescription,
       url,
@@ -61,13 +65,9 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
             offers: {
               "@type": "Offer",
               name: "AI visibility audit",
-              description: "Credited toward the first month of ongoing work.",
-              priceSpecification: {
-                "@type": "PriceSpecification",
-                minPrice: 300,
-                maxPrice: 500,
-                priceCurrency: "USD",
-              },
+              description: "One location and up to 5 services; $150 per additional location. Credited toward the first month of ongoing work.",
+              price: 497,
+              priceCurrency: "USD",
             },
           }
         : {}),
@@ -90,7 +90,7 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
       {/* Hero */}
       <section className="bg-primary text-white">
         <div className="max-w-4xl mx-auto px-5 pt-24 pb-16 md:pt-28 md:pb-20 text-center">
-          {!isHub && (
+          {!isHub && !isIndustry && (
             <p className="font-figtree text-sm text-blue-100 mb-4">
               <Link href="/services/aeo" className="text-blue-100 underline underline-offset-2 hover:text-white">
                 AI Search Optimization
@@ -122,7 +122,7 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
 
       <div className="max-w-3xl mx-auto px-5 py-14 md:py-16">
         <p className="font-figtree text-xs text-gray-500">
-          Last reviewed <time dateTime={AEO_REVIEWED_ISO}>{AEO_REVIEWED}</time> by Andrew Taronji, Digital Mosaic Studios. AI search changes quickly; we re-check these facts regularly.
+          Last reviewed <time dateTime={reviewedISO}>{reviewed}</time> by Andrew Taronji, Digital Mosaic Studios. {isIndustry ? "Rules and search behavior change; we re-check these facts regularly. This is general information, not legal advice." : "AI search changes quickly; we re-check these facts regularly."}
         </p>
 
         {/* Question-led sections: direct answer first */}
@@ -151,10 +151,10 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
         {/* Engine pages */}
         <section className="mt-14">
           <h2 className="font-figtree font-black text-2xl md:text-[28px] text-primary tracking-tight">
-            {isHub ? "How each AI engine works" : "The other AI engines"}
+            {isHub || isIndustry ? "How each AI engine works" : "The other AI engines"}
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6">
-            {(isHub ? AEO_PLATFORMS : others).map((p) => (
+            {(isHub || isIndustry ? AEO_PLATFORMS : others).map((p) => (
               <Link
                 key={p.slug}
                 href={`/services/aeo/${p.slug}`}
@@ -202,16 +202,16 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
             <div>
               <h3 className="font-figtree font-extrabold text-lg text-primary">Free AI visibility snapshot</h3>
               <p className="font-figtree text-sm text-gray-700 mt-2 leading-relaxed">
-                We ask ChatGPT, Google&rsquo;s AI answers and Perplexity 10 questions your customers would ask, then send you who each one names, whether you&rsquo;re in it, and which sites they pull from.
+                We ask ChatGPT, Google&rsquo;s AI answers and Perplexity 10 questions your customers would ask, then email you within 3 business days: who each one names, whether you&rsquo;re in it, and which sites they pull from.
               </p>
               <Link href="/ai-visibility-snapshot" className="inline-block mt-4 font-figtree font-semibold text-sm px-5 py-2.5 rounded-full bg-accent text-white hover:bg-light-accent hover:text-white transition-colors">
                 Request your snapshot
               </Link>
             </div>
             <div>
-              <h3 className="font-figtree font-extrabold text-lg text-primary">Full AI visibility audit: $300&ndash;500</h3>
+              <h3 className="font-figtree font-extrabold text-lg text-primary">Full AI visibility audit: $497</h3>
               <p className="font-figtree text-sm text-gray-700 mt-2 leading-relaxed">
-                A deeper look at every service and location, crawler access, listings and the sources the engines trust in your industry, with a prioritized fix list. Credited toward your first month if you sign on.
+                25 customer questions run through ChatGPT, Google and Perplexity, plus your crawler access, listings and the sources the engines trust in your industry, with a prioritized fix list. Covers one location and up to 5 services; $150 for each additional location. Credited toward your first month if you sign on.
               </p>
             </div>
           </div>
@@ -247,7 +247,7 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
       </div>
 
       <EnhancedCTASection
-        title={isHub ? "Find out what AI says about your business" : `See what ${page.name} says about you`}
+        title={page.ctaTitle ?? (isHub ? "Find out what AI says about your business" : `See what ${page.name} says about you`)}
         description="Free, no call required. We run the questions your customers ask and show you exactly where you stand."
         buttons={[
           { text: "Get a Free AI Snapshot", href: "/ai-visibility-snapshot", variant: "primary" },

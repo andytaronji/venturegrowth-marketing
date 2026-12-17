@@ -54,6 +54,9 @@ const BreadcrumbSchema = () => {
           case 'google-ai-overviews':
             name = 'Google AI Overviews';
             break;
+          case 'med-spa-marketing':
+            name = 'Med Spa Marketing';
+            break;
           case 'ai-visibility-snapshot':
             name = 'AI Visibility Snapshot';
             break;

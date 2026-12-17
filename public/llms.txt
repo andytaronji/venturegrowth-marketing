@@ -8,6 +8,8 @@
 - [About](https://www.digitalmosaicstudios.com/about)
 - [Our work](https://www.digitalmosaicstudios.com/work): client sites and systems we've built
 - [Case study: Towne Lake Grounds Co.](https://www.digitalmosaicstudios.com/work/towne-lake-grounds): website with an instant quote tool built on county parcel records (company owned by our founder)
+- [Case study: Gardening Thyme](https://www.digitalmosaicstudios.com/work/gardening-thyme): portfolio-first site and search ads for a Marietta garden-design company (co-owned by our founder)
+- [Case study: Novelli Pressure Washing](https://www.digitalmosaicstudios.com/work/novelli-pressure-washing): search-ready site for a Charlotte, NC pressure-washing company
 
 ## Services
 
@@ -17,6 +19,10 @@
 - [Social media](https://www.digitalmosaicstudios.com/services/social-media)
 - [Digital marketing and ads](https://www.digitalmosaicstudios.com/services/digital-marketing)
 - [Photography](https://www.digitalmosaicstudios.com/services/photography)
+
+## Industries
+
+- [Med spa marketing](https://www.digitalmosaicstudios.com/services/med-spa-marketing): treatment-and-city pages, Google Business Profile, AI search visibility and compliant ads for med spas
 
 ## AI search guides
 
@@ -31,8 +37,8 @@
 
 ## Offers
 
-- [Free AI visibility snapshot](https://www.digitalmosaicstudios.com/ai-visibility-snapshot): we run 10 customer questions through ChatGPT, Google and Perplexity and report who gets named
-- AI visibility audit: $300 to $500, credited toward the first month of ongoing work
+- [Free AI visibility snapshot](https://www.digitalmosaicstudios.com/ai-visibility-snapshot): we run 10 customer questions through ChatGPT, Google and Perplexity and email a report within 3 business days
+- AI visibility audit: $497 for one location and up to 5 services (+$150 per additional location), 25 questions across ChatGPT, Google and Perplexity; credited toward the first month of ongoing work
 
 ## Optional
 
