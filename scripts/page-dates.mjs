@@ -39,6 +39,8 @@ const ROUTES = {
   "/ai-visibility-snapshot": ["src/app/ai-visibility-snapshot/page.tsx"],
   "/work": ["src/app/work/page.tsx", "src/data/caseStudies.ts"],
   "/work/towne-lake-grounds": ["src/app/work/[slug]/page.tsx", "src/data/caseStudies.ts"],
+  "/work/gardening-thyme": ["src/app/work/[slug]/page.tsx", "src/data/caseStudies.ts"],
+  "/work/novelli-pressure-washing": ["src/app/work/[slug]/page.tsx", "src/data/caseStudies.ts"],
   "/service-areas": ["src/app/service-areas/page.tsx", "src/data/serviceCities.ts", "src/data/cityGuides.ts"],
   "/service-areas/woodstock": ["src/app/service-areas/[city]/page.tsx", "src/data/cityGuides.ts", "src/components/CityMap.tsx"],
   "/service-areas/canton": ["src/app/service-areas/[city]/page.tsx", "src/data/cityGuides.ts", "src/components/CityMap.tsx"],

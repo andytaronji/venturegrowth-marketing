@@ -189,11 +189,11 @@ export const AEO_HUB: AeoPage = {
     },
     {
       q: "What does the free AI visibility snapshot include?",
-      a: "We ask ChatGPT, Google's AI answers and Perplexity 10 questions your customers would ask about your service in your area, and send you a short report: which businesses each one names, whether you're among them, and which websites they pull from. No call required.",
+      a: "We ask ChatGPT, Google's AI answers and Perplexity 10 questions your customers would ask about your service in your area, and email you a short report within 3 business days: which businesses each one names, whether you're among them, and which websites they pull from. No call required.",
     },
     {
       q: "What does a full AI visibility audit cost?",
-      a: "$300 to $500 depending on how many services and locations you have. If you sign on for monthly work afterward, the audit fee is credited toward your first month.",
+      a: "$497 for one location and up to 5 services, plus $150 for each additional location. It covers 25 questions your customers ask, run through ChatGPT, Google and Perplexity. If you sign on for monthly work afterward, the audit fee is credited toward your first month.",
     },
   ],
   sources: [SRC.sejLocal, SRC.seerBing, SRC.steadyDemand, SRC.searchlessPerplexity, SRC.ahrefsOverlap, SRC.brightLocal, SRC.googleAi, SRC.ahrefsLlms],

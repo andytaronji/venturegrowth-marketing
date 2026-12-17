@@ -61,13 +61,9 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
             offers: {
               "@type": "Offer",
               name: "AI visibility audit",
-              description: "Credited toward the first month of ongoing work.",
-              priceSpecification: {
-                "@type": "PriceSpecification",
-                minPrice: 300,
-                maxPrice: 500,
-                priceCurrency: "USD",
-              },
+              description: "One location and up to 5 services; $150 per additional location. Credited toward the first month of ongoing work.",
+              price: 497,
+              priceCurrency: "USD",
             },
           }
         : {}),
@@ -202,16 +198,16 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
             <div>
               <h3 className="font-figtree font-extrabold text-lg text-primary">Free AI visibility snapshot</h3>
               <p className="font-figtree text-sm text-gray-700 mt-2 leading-relaxed">
-                We ask ChatGPT, Google&rsquo;s AI answers and Perplexity 10 questions your customers would ask, then send you who each one names, whether you&rsquo;re in it, and which sites they pull from.
+                We ask ChatGPT, Google&rsquo;s AI answers and Perplexity 10 questions your customers would ask, then email you within 3 business days: who each one names, whether you&rsquo;re in it, and which sites they pull from.
               </p>
               <Link href="/ai-visibility-snapshot" className="inline-block mt-4 font-figtree font-semibold text-sm px-5 py-2.5 rounded-full bg-accent text-white hover:bg-light-accent hover:text-white transition-colors">
                 Request your snapshot
               </Link>
             </div>
             <div>
-              <h3 className="font-figtree font-extrabold text-lg text-primary">Full AI visibility audit: $300&ndash;500</h3>
+              <h3 className="font-figtree font-extrabold text-lg text-primary">Full AI visibility audit: $497</h3>
               <p className="font-figtree text-sm text-gray-700 mt-2 leading-relaxed">
-                A deeper look at every service and location, crawler access, listings and the sources the engines trust in your industry, with a prioritized fix list. Credited toward your first month if you sign on.
+                25 customer questions run through ChatGPT, Google and Perplexity, plus your crawler access, listings and the sources the engines trust in your industry, with a prioritized fix list. Covers one location and up to 5 services; $150 for each additional location. Credited toward your first month if you sign on.
               </p>
             </div>
           </div>
