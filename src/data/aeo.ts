@@ -29,6 +29,14 @@ export interface AeoFaq {
 
 export interface AeoPage {
   slug: string; // "" for the hub
+  /** Set for pages outside /services/aeo (e.g. industry pages): the site path, e.g. "/industries/med-spas". */
+  path?: string;
+  /** "industry" pages reuse this layout with their own service name and CTA. */
+  kind?: "aeo" | "industry";
+  serviceName?: string;
+  ctaTitle?: string;
+  reviewed?: string;
+  reviewedISO?: string;
   name: string; // breadcrumb + card name
   metaTitle: string;
   metaDescription: string;

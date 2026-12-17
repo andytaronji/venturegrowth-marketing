@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page('/services/aeo', 'monthly', 0.9),
     ...AEO_PLATFORMS.map((p) => page(`/services/aeo/${p.slug}`, 'monthly', 0.8)),
     page('/ai-visibility-snapshot', 'monthly', 0.8),
+    page('/services/med-spa-marketing', 'monthly', 0.8),
     page('/services/social-media', 'monthly', 0.9),
     page('/services/digital-marketing', 'monthly', 0.9),
     page('/services/photography', 'monthly', 0.8),

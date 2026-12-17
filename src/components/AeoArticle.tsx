@@ -15,12 +15,16 @@ function Check() {
 }
 
 export function aeoUrl(page: AeoPage) {
+  if (page.path) return `${SITE}${page.path}`;
   return page.slug ? `${SITE}/services/aeo/${page.slug}` : `${SITE}/services/aeo`;
 }
 
 /** Server-rendered article for the AEO hub and each engine page. */
 export default function AeoArticle({ page }: { page: AeoPage }) {
-  const isHub = page.slug === "";
+  const isIndustry = page.kind === "industry";
+  const isHub = page.slug === "" && !isIndustry;
+  const reviewed = page.reviewed ?? AEO_REVIEWED;
+  const reviewedISO = page.reviewedISO ?? AEO_REVIEWED_ISO;
   const url = aeoUrl(page);
   const others = AEO_PLATFORMS.filter((p) => p.slug !== page.slug);
 
@@ -32,7 +36,7 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
       url,
       name: page.metaTitle,
       description: page.metaDescription,
-      dateModified: AEO_REVIEWED_ISO,
+      dateModified: reviewedISO,
       inLanguage: "en-US",
       isPartOf: { "@type": "WebSite", name: "Digital Mosaic Studios", url: SITE },
       citation: page.sources.map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url })),
@@ -40,7 +44,7 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      name: isHub ? "AI Search Optimization (AEO)" : `AI search optimization for ${page.name}`,
+      name: page.serviceName ?? (isHub ? "AI Search Optimization (AEO)" : `AI search optimization for ${page.name}`),
       serviceType: "AI search optimization",
       description: page.metaDescription,
       url,
@@ -86,7 +90,7 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
       {/* Hero */}
       <section className="bg-primary text-white">
         <div className="max-w-4xl mx-auto px-5 pt-24 pb-16 md:pt-28 md:pb-20 text-center">
-          {!isHub && (
+          {!isHub && !isIndustry && (
             <p className="font-figtree text-sm text-blue-100 mb-4">
               <Link href="/services/aeo" className="text-blue-100 underline underline-offset-2 hover:text-white">
                 AI Search Optimization
@@ -118,7 +122,7 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
 
       <div className="max-w-3xl mx-auto px-5 py-14 md:py-16">
         <p className="font-figtree text-xs text-gray-500">
-          Last reviewed <time dateTime={AEO_REVIEWED_ISO}>{AEO_REVIEWED}</time> by Andrew Taronji, Digital Mosaic Studios. AI search changes quickly; we re-check these facts regularly.
+          Last reviewed <time dateTime={reviewedISO}>{reviewed}</time> by Andrew Taronji, Digital Mosaic Studios. {isIndustry ? "Rules and search behavior change; we re-check these facts regularly. This is general information, not legal advice." : "AI search changes quickly; we re-check these facts regularly."}
         </p>
 
         {/* Question-led sections: direct answer first */}
@@ -147,10 +151,10 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
         {/* Engine pages */}
         <section className="mt-14">
           <h2 className="font-figtree font-black text-2xl md:text-[28px] text-primary tracking-tight">
-            {isHub ? "How each AI engine works" : "The other AI engines"}
+            {isHub || isIndustry ? "How each AI engine works" : "The other AI engines"}
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6">
-            {(isHub ? AEO_PLATFORMS : others).map((p) => (
+            {(isHub || isIndustry ? AEO_PLATFORMS : others).map((p) => (
               <Link
                 key={p.slug}
                 href={`/services/aeo/${p.slug}`}
@@ -243,7 +247,7 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
       </div>
 
       <EnhancedCTASection
-        title={isHub ? "Find out what AI says about your business" : `See what ${page.name} says about you`}
+        title={page.ctaTitle ?? (isHub ? "Find out what AI says about your business" : `See what ${page.name} says about you`)}
         description="Free, no call required. We run the questions your customers ask and show you exactly where you stand."
         buttons={[
           { text: "Get a Free AI Snapshot", href: "/ai-visibility-snapshot", variant: "primary" },

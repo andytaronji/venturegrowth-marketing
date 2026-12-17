@@ -37,6 +37,7 @@ const ROUTES = {
   "/services/aeo/google-ai-overviews": ["src/app/services/aeo/[platform]/page.tsx", ...AEO],
   "/services/aeo/perplexity": ["src/app/services/aeo/[platform]/page.tsx", ...AEO],
   "/ai-visibility-snapshot": ["src/app/ai-visibility-snapshot/page.tsx"],
+  "/services/med-spa-marketing": ["src/app/services/med-spa-marketing/page.tsx", "src/data/industries.ts", ...AEO],
   "/work": ["src/app/work/page.tsx", "src/data/caseStudies.ts"],
   "/work/towne-lake-grounds": ["src/app/work/[slug]/page.tsx", "src/data/caseStudies.ts"],
   "/work/gardening-thyme": ["src/app/work/[slug]/page.tsx", "src/data/caseStudies.ts"],
