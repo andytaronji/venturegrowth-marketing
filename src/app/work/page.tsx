@@ -65,6 +65,7 @@ const projects: Project[] = [
     alt: "Novelli Pressure Washing website homepage",
     brief:
       "A pressure-washing business serving the greater Charlotte area wanted a clean, trustworthy site that ranks for its services across a wide service radius.",
+    caseStudy: "novelli-pressure-washing",
     built: [
       "Custom website with a clear, conversion-focused homepage",
       "Dedicated service pages and service-area coverage",
@@ -81,6 +82,8 @@ const projects: Project[] = [
     alt: "Gardening Thyme website homepage",
     brief:
       "A garden-design and maintenance studio needed a visual, portfolio-forward site to show its work and book design consultations.",
+    caseStudy: "gardening-thyme",
+    note: "Our founder co-owned this company and ran its marketing.",
     built: [
       "Custom website with a photo-led, portfolio-first layout",
       "Service pages for garden design, maintenance & permaculture lawns",

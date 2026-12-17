@@ -8,6 +8,8 @@
 - [About](https://www.digitalmosaicstudios.com/about)
 - [Our work](https://www.digitalmosaicstudios.com/work): client sites and systems we've built
 - [Case study: Towne Lake Grounds Co.](https://www.digitalmosaicstudios.com/work/towne-lake-grounds): website with an instant quote tool built on county parcel records (company owned by our founder)
+- [Case study: Gardening Thyme](https://www.digitalmosaicstudios.com/work/gardening-thyme): portfolio-first site and search ads for a Marietta garden-design company (co-owned by our founder)
+- [Case study: Novelli Pressure Washing](https://www.digitalmosaicstudios.com/work/novelli-pressure-washing): search-ready site for a Charlotte, NC pressure-washing company
 
 ## Services
 

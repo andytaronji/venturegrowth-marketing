@@ -98,6 +98,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
           </div>
         </section>
 
+        {c.measured && (
         <section className="mt-12">
           <h2 className="font-figtree font-black text-2xl md:text-[28px] text-primary tracking-tight">Measured</h2>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-5">
@@ -108,11 +109,12 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
               </div>
             ))}
           </div>
-          <p className="font-figtree text-xs text-gray-600 mt-3">{c.measuredNote}</p>
+          {c.measuredNote && <p className="font-figtree text-xs text-gray-600 mt-3">{c.measuredNote}</p>}
         </section>
+        )}
 
         <section className="mt-12">
-          <h2 className="font-figtree font-black text-2xl md:text-[28px] text-primary tracking-tight">Results so far</h2>
+          <h2 className="font-figtree font-black text-2xl md:text-[28px] text-primary tracking-tight">{c.slug === "gardening-thyme" ? "Results" : "Results so far"}</h2>
           {c.results.map((r) => (
             <p key={r} className="font-figtree text-base text-gray-800 mt-3 leading-relaxed">{r}</p>
           ))}

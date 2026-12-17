@@ -14,8 +14,8 @@ export interface CaseStudy {
   disclosure?: string;
   brief: string[];
   built: { t: string; d: string }[];
-  measured: { stat: string; label: string }[];
-  measuredNote: string;
+  measured?: { stat: string; label: string }[];
+  measuredNote?: string;
   results: string[];
   stack: string[];
   updated: string;
@@ -78,6 +78,66 @@ export const CASE_STUDIES: CaseStudy[] = [
       "The site is new, so it's early for rankings. Google Search Console shows it already appearing in searches across its service towns, and we'll add ranking and lead results here once they're strong enough to be worth showing.",
     ],
     stack: ["Next.js", "Vercel", "County GIS data", "Schema.org", "GA4"],
+    updated: "December 16, 2026",
+    updatedISO: "2026-12-16",
+  },
+  {
+    slug: "gardening-thyme",
+    name: "Gardening Thyme",
+    category: "Garden Design",
+    location: "Marietta & metro Atlanta, GA",
+    image: "/work/gardening-thyme.jpg",
+    imageAlt: "Gardening Thyme website homepage",
+    metaTitle: "Case Study: Gardening Thyme Website & Search Ads | Digital Mosaic Studios",
+    metaDescription:
+      "A portfolio-first website and Google Search ads for Gardening Thyme, a Marietta garden-design company that did about $250,000 in revenue in 2026.",
+    h1: "Gardening Thyme: a portfolio-first site for a garden-design company",
+    disclosure:
+      "Our founder, Andrew Taronji, co-owned Gardening Thyme and ran its marketing through 2026.",
+    brief: [
+      "Gardening Thyme is a garden-design and maintenance company based in Marietta, serving metro Atlanta.",
+      "Garden design sells on what people can see, so the company needed a visual, portfolio-forward website that showed its work and made it easy to book a design consultation, plus search ads that reached homeowners in the towns it wanted to grow in.",
+    ],
+    built: [
+      { t: "A photo-led, portfolio-first website", d: "The work leads every page, with a project gallery that lets the gardens make the case." },
+      { t: "Service pages", d: "Dedicated pages for garden design, garden maintenance and permaculture lawns, so each service can be found on its own." },
+      { t: "Consultation flow", d: "Clear contact and consultation requests from every page, so interested homeowners can reach out while they're looking at the work." },
+      { t: "Blog", d: "A blog for seasonal advice and project stories, giving the site fresh, useful content." },
+      { t: "Google Search ads", d: "Search campaigns built only on keywords with proven local search volume, aimed at Marietta, Woodstock, Smyrna, Vinings, Alpharetta, Sandy Springs and Milton." },
+    ],
+    results: [
+      "Gardening Thyme, a company our founder co-owned and ran marketing for, did about $250,000 in revenue in 2026.",
+      "That's the business's total revenue, not a number we credit to the website and ads alone.",
+    ],
+    stack: ["Web design", "Portfolio", "Blog", "Google Ads"],
+    updated: "December 16, 2026",
+    updatedISO: "2026-12-16",
+  },
+  {
+    slug: "novelli-pressure-washing",
+    name: "Novelli Pressure Washing",
+    category: "Pressure Washing",
+    location: "Charlotte, NC",
+    image: "/work/novelli.jpg",
+    imageAlt: "Novelli Pressure Washing website homepage",
+    metaTitle: "Case Study: Novelli Pressure Washing Website | Digital Mosaic Studios",
+    metaDescription:
+      "A conversion-focused website for a Charlotte, NC pressure-washing company: service pages, service-area coverage, a free-quote flow and FAQ content built for search and AI answers.",
+    h1: "Novelli Pressure Washing: a search-ready site for a Charlotte service business",
+    brief: [
+      "Novelli Pressure Washing serves homeowners across the greater Charlotte, North Carolina area.",
+      "The company wanted a clean, trustworthy website that turns visitors into quote requests and can rank for its services across a wide service radius.",
+    ],
+    built: [
+      { t: "A conversion-focused homepage", d: "A clear, trustworthy first screen that says what the company does and where, with the quote request one tap away." },
+      { t: "Service pages and service-area coverage", d: "A dedicated page for each service and coverage for the areas around Charlotte the company serves." },
+      { t: "Free-quote request flow", d: "A simple form that captures what the customer needs so the company can quote quickly." },
+      { t: "Blog and FAQ built for search and AI answers", d: "Question-led content with FAQ schema, written so both Google and AI answer engines can understand and quote it." },
+    ],
+    results: [
+      "We'll add results to this page once we have data we can show. For now, this is what we built and why.",
+    ],
+    stack: ["Next.js", "Local SEO", "FAQ schema", "Lead capture"],
     updated: "December 16, 2026",
     updatedISO: "2026-12-16",
   },
