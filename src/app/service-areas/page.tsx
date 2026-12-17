@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import EnhancedCTASection from "@/components/EnhancedCTASection";
 import { CITIES, MATRIX_SERVICE_SLUGS, MATRIX_SERVICES } from "@/data/serviceCities";
+import { getCityGuide } from "@/data/cityGuides";
 
 const SITE = "https://www.digitalmosaicstudios.com";
 const URL = `${SITE}/service-areas`;
@@ -62,6 +63,14 @@ export default function ServiceAreasPage() {
               <p className="text-gray-600 text-sm mt-3">
                 Serving {city.name} — {city.blurb}
               </p>
+              {getCityGuide(city.slug) && (
+                <Link
+                  href={`/service-areas/${city.slug}`}
+                  className="inline-block mt-3 font-figtree text-sm font-bold text-[#0052a3] underline underline-offset-2 hover:text-primary"
+                >
+                  Marketing in {city.name}: our local guide →
+                </Link>
+              )}
               <ul className="mt-4 space-y-1.5">
                 {services.map((svc) => (
                   <li key={svc.slug}>

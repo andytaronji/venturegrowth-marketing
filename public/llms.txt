@@ -23,6 +23,11 @@
 - [Google AI Overviews, AI Mode and Gemini](https://www.digitalmosaicstudios.com/services/aeo/google-ai-overviews)
 - [How Perplexity cites sources](https://www.digitalmosaicstudios.com/services/aeo/perplexity)
 
+## Local guides
+
+- [Marketing for Woodstock, GA businesses](https://www.digitalmosaicstudios.com/service-areas/woodstock)
+- [Marketing for Canton, GA businesses](https://www.digitalmosaicstudios.com/service-areas/canton)
+
 ## Offers
 
 - [Free AI visibility snapshot](https://www.digitalmosaicstudios.com/ai-visibility-snapshot): we run 10 customer questions through ChatGPT, Google and Perplexity and report who gets named

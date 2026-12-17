@@ -38,7 +38,9 @@ const ROUTES = {
   "/services/aeo/perplexity": ["src/app/services/aeo/[platform]/page.tsx", ...AEO],
   "/ai-visibility-snapshot": ["src/app/ai-visibility-snapshot/page.tsx"],
   "/work": ["src/app/work/page.tsx"],
-  "/service-areas": ["src/app/service-areas/page.tsx", "src/data/serviceCities.ts"],
+  "/service-areas": ["src/app/service-areas/page.tsx", "src/data/serviceCities.ts", "src/data/cityGuides.ts"],
+  "/service-areas/woodstock": ["src/app/service-areas/[city]/page.tsx", "src/data/cityGuides.ts", "src/components/CityMap.tsx"],
+  "/service-areas/canton": ["src/app/service-areas/[city]/page.tsx", "src/data/cityGuides.ts", "src/components/CityMap.tsx"],
   "/faq": ["src/app/faq/page.tsx", "src/data/faqs.ts"],
   "/about": ["src/app/about/page.tsx", "src/components/EnhancedAboutHero.tsx", "src/components/EnhancedAboutSection.tsx", "src/components/AboutBusinessFocusSection.tsx"],
   "/about/facts": ["src/app/about/facts/page.tsx"],
@@ -47,10 +49,10 @@ const ROUTES = {
   "/privacy-policy": ["src/app/privacy-policy/page.tsx"],
   // Service x city pages: one date per service, from its page, the shared
   // city/service data and the shared template.
-  "/services/web-design/[city]": ["src/app/services/web-design/[city]/page.tsx", "src/data/serviceCities.ts", "src/components/ServiceCityClient.tsx"],
-  "/services/seo/[city]": ["src/app/services/seo/[city]/page.tsx", "src/data/serviceCities.ts", "src/components/ServiceCityClient.tsx"],
-  "/services/social-media/[city]": ["src/app/services/social-media/[city]/page.tsx", "src/data/serviceCities.ts", "src/components/ServiceCityClient.tsx"],
-  "/services/digital-marketing/[city]": ["src/app/services/digital-marketing/[city]/page.tsx", "src/data/serviceCities.ts", "src/components/ServiceCityClient.tsx"],
+  "/services/web-design/[city]": ["src/app/services/web-design/[city]/page.tsx", "src/data/serviceCities.ts", "src/data/cityGuides.ts", "src/components/ServiceCityClient.tsx"],
+  "/services/seo/[city]": ["src/app/services/seo/[city]/page.tsx", "src/data/serviceCities.ts", "src/data/cityGuides.ts", "src/components/ServiceCityClient.tsx"],
+  "/services/social-media/[city]": ["src/app/services/social-media/[city]/page.tsx", "src/data/serviceCities.ts", "src/data/cityGuides.ts", "src/components/ServiceCityClient.tsx"],
+  "/services/digital-marketing/[city]": ["src/app/services/digital-marketing/[city]/page.tsx", "src/data/serviceCities.ts", "src/data/cityGuides.ts", "src/components/ServiceCityClient.tsx"],
 };
 
 // Calendar date in the business's own time zone (not UTC).
