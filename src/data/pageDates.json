@@ -12,15 +12,17 @@
   "/services/aeo/perplexity": "2026-12-16",
   "/ai-visibility-snapshot": "2026-12-16",
   "/work": "2026-12-06",
-  "/service-areas": "2026-12-06",
+  "/service-areas": "2026-12-16",
+  "/service-areas/woodstock": "2026-12-16",
+  "/service-areas/canton": "2026-12-16",
   "/faq": "2026-12-06",
   "/about": "2026-12-06",
   "/about/facts": "2026-12-16",
   "/contact": "2026-06-22",
   "/blog": "2026-12-10",
   "/privacy-policy": "2026-12-11",
-  "/services/web-design/[city]": "2026-12-06",
-  "/services/seo/[city]": "2026-12-06",
-  "/services/social-media/[city]": "2026-12-06",
-  "/services/digital-marketing/[city]": "2026-12-06"
+  "/services/web-design/[city]": "2026-12-16",
+  "/services/seo/[city]": "2026-12-16",
+  "/services/social-media/[city]": "2026-12-16",
+  "/services/digital-marketing/[city]": "2026-12-16"
 }

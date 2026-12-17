@@ -1,9 +1,12 @@
 import Link from "next/link";
 import EnhancedCTASection from "@/components/EnhancedCTASection";
-import type { MatrixCity, MatrixService } from "@/data/serviceCities";
+import { MATRIX_SERVICES, MATRIX_SERVICE_SLUGS, type MatrixCity, type MatrixService } from "@/data/serviceCities";
+import { getCityGuide } from "@/data/cityGuides";
 
 /* Server-rendered, presentational. Localized per city so each page is unique, not a city-name swap. */
 export default function ServiceCityClient({ service, city }: { service: MatrixService; city: MatrixCity }) {
+  const guide = getCityGuide(city.slug);
+  const siblings = MATRIX_SERVICE_SLUGS.filter((s) => s !== service.slug).map((s) => MATRIX_SERVICES[s]).filter(Boolean);
   return (
     <div className="relative min-h-screen overflow-hidden bg-dark-solid">
       <div className="fixed inset-0 pointer-events-none z-0">
@@ -75,6 +78,15 @@ export default function ServiceCityClient({ service, city }: { service: MatrixSe
                       <p className="text-white/80 font-figtree text-base leading-relaxed">
                         {service.localAngle}
                       </p>
+                      {guide && (
+                        <p className="text-white/80 font-figtree text-base leading-relaxed mt-4">
+                          {guide.matrixNote}{" "}
+                          <Link href={`/service-areas/${guide.slug}`} className="underline underline-offset-2" style={{ color: "#89CFF0" }}>
+                            Read our {city.name} guide
+                          </Link>
+                          .
+                        </p>
+                      )}
                     </div>
                     <div className="md:col-span-2">
                       <h3 className="font-figtree font-semibold text-white text-lg mb-4" style={{ textShadow: "0 1px 2px rgba(0,0,0,0.2)" }}>
@@ -93,10 +105,36 @@ export default function ServiceCityClient({ service, city }: { service: MatrixSe
                     </div>
                   </div>
 
-                  <p className="text-white/50 font-figtree text-sm mt-10">
+                  <div className="mt-10">
+                    <h3 className="font-figtree font-semibold text-white text-base mb-3">More for {city.name} businesses</h3>
+                    <ul className="flex flex-wrap gap-2">
+                      {siblings.map((s) => (
+                        <li key={s.slug}>
+                          <Link
+                            href={`/services/${s.slug}/${city.slug}`}
+                            className="inline-block font-figtree text-sm px-4 py-2 rounded-full border border-white/25 text-white hover:bg-white/10"
+                            style={{ color: "#fff" }}
+                          >
+                            {s.name} in {city.name}
+                          </Link>
+                        </li>
+                      ))}
+                      <li>
+                        <Link
+                          href="/services/aeo"
+                          className="inline-block font-figtree text-sm px-4 py-2 rounded-full border border-white/25 text-white hover:bg-white/10"
+                          style={{ color: "#fff" }}
+                        >
+                          AI search (AEO)
+                        </Link>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <p className="text-white/70 font-figtree text-sm mt-8">
                     Every engagement is scoped to your goals and budget in a free consultation.{" "}
-                    <Link href={`/services/${service.slug}`} style={{ color: "var(--accent)" }}>See full {service.name} details</Link>, or{" "}
-                    <Link href="/contact" style={{ color: "var(--accent)" }}>start the conversation</Link>.
+                    <Link href={`/services/${service.slug}`} className="underline underline-offset-2" style={{ color: "#89CFF0" }}>See full {service.name} details</Link>, or{" "}
+                    <Link href="/contact" className="underline underline-offset-2" style={{ color: "#89CFF0" }}>start the conversation</Link>.
                   </p>
                 </div>
               </div>

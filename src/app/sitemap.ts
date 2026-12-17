@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { blogPosts } from '@/data/blogPosts';
 import { CITIES, MATRIX_SERVICE_SLUGS } from '@/data/serviceCities';
 import { AEO_PLATFORMS } from '@/data/aeo';
+import { CITY_GUIDES } from '@/data/cityGuides';
 import pageDates from '@/data/pageDates.json';
 
 const SITE = 'https://www.digitalmosaicstudios.com';
@@ -37,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page('/services/photography', 'monthly', 0.8),
     page('/work', 'monthly', 0.8),
     page('/service-areas', 'monthly', 0.7),
+    ...CITY_GUIDES.map((g) => page(`/service-areas/${g.slug}`, 'monthly', 0.8)),
     page('/faq', 'monthly', 0.7),
     page('/about', 'monthly', 0.7),
     page('/about/facts', 'monthly', 0.6),
