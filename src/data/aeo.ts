@@ -189,7 +189,7 @@ export const AEO_HUB: AeoPage = {
     },
     {
       q: "What does the free AI visibility snapshot include?",
-      a: "We ask ChatGPT, Google's AI answers and Perplexity 10 questions your customers would ask about your service in your area, and send you a short report: which businesses each one names, whether you're among them, and which websites they pull from. No call required.",
+      a: "We ask ChatGPT, Google's AI answers and Perplexity 10 questions your customers would ask about your service in your area, and email you a short report within 3 business days: which businesses each one names, whether you're among them, and which websites they pull from. No call required.",
     },
     {
       q: "What does a full AI visibility audit cost?",

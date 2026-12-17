@@ -202,7 +202,7 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
             <div>
               <h3 className="font-figtree font-extrabold text-lg text-primary">Free AI visibility snapshot</h3>
               <p className="font-figtree text-sm text-gray-700 mt-2 leading-relaxed">
-                We ask ChatGPT, Google&rsquo;s AI answers and Perplexity 10 questions your customers would ask, then send you who each one names, whether you&rsquo;re in it, and which sites they pull from.
+                We ask ChatGPT, Google&rsquo;s AI answers and Perplexity 10 questions your customers would ask, then email you within 3 business days: who each one names, whether you&rsquo;re in it, and which sites they pull from.
               </p>
               <Link href="/ai-visibility-snapshot" className="inline-block mt-4 font-figtree font-semibold text-sm px-5 py-2.5 rounded-full bg-accent text-white hover:bg-light-accent hover:text-white transition-colors">
                 Request your snapshot
