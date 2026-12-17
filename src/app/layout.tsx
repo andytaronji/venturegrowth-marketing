@@ -13,6 +13,47 @@ import GoogleAnalytics from "@/components/GoogleAnalytics";
 // Montserrat fonts are imported in globals.css via @fontsource
 // Roboto removed to reduce bundle size - using system fonts as fallback
 
+// Countries where analytics/ads cookies need opt-in consent (EEA + UK + Switzerland).
+// Visitors there start "denied" until they accept the banner; everyone else starts
+// "granted" (opt-out model, as the privacy policy describes) and can still choose
+// "necessary only" in the banner.
+const OPT_IN_REGIONS = [
+  'AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT',
+  'LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH',
+];
+
+const GTAG_BOOTSTRAP = `
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window.gtag = gtag;
+// Consent Mode v2. The region-specific default wins for visitors in those countries.
+gtag('consent', 'default', {
+  ad_storage: 'denied', analytics_storage: 'denied',
+  ad_user_data: 'denied', ad_personalization: 'denied',
+  region: ${JSON.stringify(OPT_IN_REGIONS)},
+  wait_for_update: 500
+});
+gtag('consent', 'default', {
+  ad_storage: 'granted', analytics_storage: 'granted',
+  ad_user_data: 'granted', ad_personalization: 'granted',
+  functionality_storage: 'granted', security_storage: 'granted'
+});
+// Re-apply a choice the visitor already made in the banner.
+try {
+  var c = localStorage.getItem('dms_cookie_consent');
+  if (c === 'granted' || c === 'necessary') {
+    var v = c === 'granted' ? 'granted' : 'denied';
+    gtag('consent', 'update', {
+      ad_storage: v, analytics_storage: v, ad_user_data: v, ad_personalization: v
+    });
+  }
+} catch (e) {}
+gtag('js', new Date());
+// send_page_view:false — page views come from <GoogleAnalytics> with the settled title.
+gtag('config', 'G-8ZZWWGRYWN', { send_page_view: false });
+gtag('config', 'AW-17079402860');
+`;
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.digitalmosaicstudios.com'),
   title: "Luxury Marketing Solutions for Small Businesses & Startups | Digital Mosaic Studios",
@@ -78,50 +119,22 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="//res.cloudinary.com" />
         <link rel="dns-prefetch" href="//www.googletagmanager.com" />
         <link rel="dns-prefetch" href="//www.google-analytics.com" />
+        {/* gtag bootstrap — must run before hydration (see GoogleAnalytics.tsx). */}
+        <script
+          id="gtag-bootstrap"
+          dangerouslySetInnerHTML={{ __html: GTAG_BOOTSTRAP }}
+        />
       </head>
       <body
         className="antialiased min-h-screen flex flex-col font-sans"
       >
-        {/* Google Analytics + Ads - load afterInteractive so the page_view fires reliably on every visit */}
+        {/* Google Analytics + Ads library. The gtag() setup itself runs in <head> (above)
+            so window.gtag exists before React hydrates and the first page_view is never dropped. */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-8ZZWWGRYWN"
           strategy="afterInteractive"
         />
-        <Script id="google-analytics-combined" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
 
-            // Consent Mode v2 — deny analytics/ads storage by default until the user accepts (see CookieConsent)
-            gtag('consent', 'default', {
-              'ad_storage': 'denied',
-              'analytics_storage': 'denied',
-              'ad_user_data': 'denied',
-              'ad_personalization': 'denied',
-              'functionality_storage': 'granted',
-              'security_storage': 'granted',
-              'wait_for_update': 500
-            });
-            // Re-apply a previously granted choice before the banner mounts
-            try {
-              if (localStorage.getItem('dms_cookie_consent') === 'granted') {
-                gtag('consent', 'update', {
-                  'ad_storage': 'granted',
-                  'analytics_storage': 'granted',
-                  'ad_user_data': 'granted',
-                  'ad_personalization': 'granted'
-                });
-              }
-            } catch (e) {}
-
-            gtag('js', new Date());
-            // send_page_view:false — pageviews are sent from <GoogleAnalytics> with the
-            // correct, settled page title on every navigation (incl. initial load).
-            gtag('config', 'G-8ZZWWGRYWN', { send_page_view: false });
-            gtag('config', 'AW-17079402860');
-          `}
-        </Script>
-        
         {/* Google Ads Conversion Tracking */}
         <Script id="google-ads-conversion" strategy="afterInteractive">
           {`
