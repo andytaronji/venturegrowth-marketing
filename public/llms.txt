@@ -7,6 +7,7 @@
 - [Facts at a glance](https://www.digitalmosaicstudios.com/about/facts): services, service area, contact details and published prices
 - [About](https://www.digitalmosaicstudios.com/about)
 - [Our work](https://www.digitalmosaicstudios.com/work): client sites and systems we've built
+- [Case study: Towne Lake Grounds Co.](https://www.digitalmosaicstudios.com/work/towne-lake-grounds): website with an instant quote tool built on county parcel records (company owned by our founder)
 
 ## Services
 
