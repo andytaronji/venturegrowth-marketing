@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: "What happens after the snapshot?",
-    a: "Nothing, unless you want more. If you'd like the full picture, our AI visibility audit covers every service and location, crawler access, your listings and the sources the engines trust in your industry. It costs $300 to $500 and is credited toward your first month if you sign on for ongoing work.",
+    a: "Nothing, unless you want more. If you'd like the full picture, our AI visibility audit runs 25 customer questions through ChatGPT, Google and Perplexity and checks your crawler access, your listings and the sources the engines trust in your industry. It costs $497 for one location and up to 5 services, plus $150 for each additional location, and is credited toward your first month if you sign on for ongoing work.",
   },
   {
     q: "Why do the answers change when I ask myself?",

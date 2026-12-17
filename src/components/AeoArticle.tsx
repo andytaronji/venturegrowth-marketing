@@ -61,13 +61,9 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
             offers: {
               "@type": "Offer",
               name: "AI visibility audit",
-              description: "Credited toward the first month of ongoing work.",
-              priceSpecification: {
-                "@type": "PriceSpecification",
-                minPrice: 300,
-                maxPrice: 500,
-                priceCurrency: "USD",
-              },
+              description: "One location and up to 5 services; $150 per additional location. Credited toward the first month of ongoing work.",
+              price: 497,
+              priceCurrency: "USD",
             },
           }
         : {}),
@@ -209,9 +205,9 @@ export default function AeoArticle({ page }: { page: AeoPage }) {
               </Link>
             </div>
             <div>
-              <h3 className="font-figtree font-extrabold text-lg text-primary">Full AI visibility audit: $300&ndash;500</h3>
+              <h3 className="font-figtree font-extrabold text-lg text-primary">Full AI visibility audit: $497</h3>
               <p className="font-figtree text-sm text-gray-700 mt-2 leading-relaxed">
-                A deeper look at every service and location, crawler access, listings and the sources the engines trust in your industry, with a prioritized fix list. Credited toward your first month if you sign on.
+                25 customer questions run through ChatGPT, Google and Perplexity, plus your crawler access, listings and the sources the engines trust in your industry, with a prioritized fix list. Covers one location and up to 5 services; $150 for each additional location. Credited toward your first month if you sign on.
               </p>
             </div>
           </div>

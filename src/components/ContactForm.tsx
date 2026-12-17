@@ -320,7 +320,7 @@ const ContactForm = ({ defaultSubject = '', messagePlaceholder, heading = 'Get i
               >
                 <option value="">Select a subject</option>
                 <option value="Free AI Visibility Snapshot">Free AI Visibility Snapshot</option>
-                <option value="AI Visibility Audit">AI Visibility Audit ($300–500)</option>
+                <option value="AI Visibility Audit">AI Visibility Audit ($497)</option>
                 <option value="Startup Growth Consultation">Startup Growth Consultation</option>
                 <option value="Small Business Marketing Audit">Small Business Marketing Audit</option>
                 <option value="Marketing Consultations">Marketing Consultations</option>
