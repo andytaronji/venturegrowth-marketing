@@ -27,6 +27,128 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "get-recommended-by-chatgpt-ai-search-local-business",
+    title: "How to Get Your Business Recommended by ChatGPT, Google AI Overviews, and Perplexity",
+    excerpt: "More customers now ask AI tools like ChatGPT for a recommendation before they ever open a map. Here is how those tools decide which local businesses to name, and what metro Atlanta owners can actually do to show up.",
+    content: [
+      {
+        type: 'heading',
+        level: 2,
+        text: 'How Do AI Tools Like ChatGPT Decide Which Local Businesses to Recommend?',
+        keywords: ['how to get my business recommended by chatgpt', 'AI search', 'local business'],
+        id: 'how-ai-recommends'
+      },
+      {
+        type: 'paragraph',
+        text: "AI search tools recommend the businesses they can find clear, consistent, and trustworthy information about across the open web. Rather than keeping their own directory, tools like ChatGPT, Google AI Overviews, and Perplexity assemble an answer in real time from sources they already trust: your website, your Google Business Profile, review sites, and established directories. If those sources agree on who you are, what you do, and where you do it, you become easy to recommend. If they are thin, outdated, or contradictory, the AI simply names a competitor it understands better."
+      },
+      {
+        type: 'paragraph',
+        text: "This matters more every month. In BrightLocal's 2026 Local Consumer Review Survey, the share of consumers using ChatGPT and other generative AI tools for local recommendations jumped from 6% in 2025 to 45% in 2026—making AI the third most popular way people find local businesses, behind only Facebook and Google. For a service business in Marietta or the greater Atlanta area, being invisible to these tools is quickly becoming as costly as being invisible on Google's map pack."
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Where Do AI Search Tools Get Their Information About Local Businesses?',
+        keywords: ['AI citations', 'AI sources', 'local SEO'],
+        id: 'where-ai-gets-info'
+      },
+      {
+        type: 'paragraph',
+        text: "They pull from a surprisingly small set of sources, and knowing which ones carry the most weight tells you exactly where to spend your effort. BrightLocal's Local AI Visibility Study, published in September 2026 and based on roughly 200,000 non-branded local prompts, analyzed about 1.9 million citations to see what AI tools actually reference when they answer a local question."
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Your Own Website Is the Single Biggest Source',
+        keywords: ['business website', 'location pages', 'website development'],
+        id: 'your-website'
+      },
+      {
+        type: 'paragraph',
+        text: "According to BrightLocal's study, business websites accounted for 42% of all citations AI tools used—more than any other category—and 93% of the unique source domains were business websites. In plain terms, the AI reads your site. A clear website with a dedicated page for each core service, accurate name, address, and phone details, and honest information about your experience and your service areas gives these tools something concrete to quote. A vague one-page site gives them almost nothing to work with."
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Google Business Profile and Review Sites Carry the Rest',
+        keywords: ['Google Business Profile', 'reviews', 'Yelp'],
+        id: 'gbp-and-reviews'
+      },
+      {
+        type: 'paragraph',
+        text: "The same study found Google Business Profile was the top single source, making up about 28.6% of citations, followed by Yelp at roughly 9.5%, then Facebook, Tripadvisor, and other directories. Notably, the tools behave differently: Google AI Overviews and AI Mode lean heavily on Google Business Profile, while ChatGPT draws more on Yelp and Bing. The practical takeaway is to keep your Google Business Profile complete and current and to maintain an accurate presence on the directories that matter in your industry—because you cannot predict which tool a customer will ask."
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Do Online Reviews Affect Whether AI Recommends You?',
+        keywords: ['online reviews', 'review summaries', 'reputation'],
+        id: 'do-reviews-matter'
+      },
+      {
+        type: 'paragraph',
+        text: "Yes—reviews feed directly into what AI tools say about you. BrightLocal's 2026 survey found that 97% of consumers read reviews for local businesses, and 82% now read AI-generated review summaries, with 23% saying they would rely on the summary alone to decide. Those AI summaries are built from the reviews on your profiles. A steady stream of recent, detailed, positive reviews gives the AI consistent, favorable material to summarize; a short or stale review history leaves it little to say. Asking satisfied customers for honest Google reviews, and responding to each one, remains one of the highest-leverage things a local business can do—now for both human readers and the AI tools reading on their behalf."
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Why Does ChatGPT Recommend a Different Business Every Time?',
+        keywords: ['AI inconsistency', 'AI visibility', 'ChatGPT results'],
+        id: 'why-results-change'
+      },
+      {
+        type: 'paragraph',
+        text: "Because AI answers are not fixed rankings. BrightLocal found that repeat runs of the same local prompt returned overlapping businesses only 20–33% of the time, and ChatGPT named about 4.1 businesses per answer on average. A business that appeared once showed up in only about half of later runs. This inconsistency is exactly why a single strong source is not enough: the more places that clearly and consistently confirm your business, the more often you survive into the final answer. Proximity still counts too—more than half of AI picks in the study were within five miles of the searcher—so genuine local signals remain essential."
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'What Can a Metro Atlanta Business Do to Get Recommended by AI?',
+        keywords: ['AI search optimization atlanta', 'AEO', 'GEO'],
+        id: 'what-to-do'
+      },
+      {
+        type: 'paragraph',
+        text: "The work overlaps heavily with good local SEO, with a few additions aimed squarely at how AI reads the web. The goal is to make your business the easiest, clearest, most consistent answer to the questions your customers are asking:"
+      },
+      {
+        type: 'list',
+        text: 'Practical steps to improve your AI search visibility',
+        items: [
+          'Build a clear, well-structured website with a dedicated page for each core service and the metro Atlanta cities you serve',
+          'Write in plain, answer-first language—state what you do and where in the first sentence, so AI tools can quote you directly',
+          'Claim and fully complete your Google Business Profile, keeping hours, categories, services, and photos current',
+          'Keep your name, address, and phone identical across your website, Google, and every directory listing',
+          'Earn recent, detailed reviews and respond to them, so AI review summaries have strong material to draw from',
+          'Maintain an accurate presence on the directories that matter in your industry, not just Google'
+        ]
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'The Bottom Line',
+        keywords: ['AI search optimization', 'Digital Mosaic Studios', 'metro Atlanta'],
+        id: 'bottom-line'
+      },
+      {
+        type: 'paragraph',
+        text: "Getting named by ChatGPT, Google AI Overviews, and Perplexity is not a trick—it is the natural result of a clear website, a complete Google Business Profile, honest reviews, and consistent details across the web. This is the work we focus on at Digital Mosaic Studios through our AI search optimization services for businesses in Marietta, Atlanta, and the surrounding metro area. To go deeper on a specific engine, see our AI search hub at /services/aeo and our ChatGPT guide at /services/aeo/chatgpt. And if you want to know where you stand right now, our free AI visibility snapshot at /ai-visibility-snapshot shows how today's AI tools currently see your business."
+      }
+    ],
+    seoData: {
+      metaDescription: "How ChatGPT, Google AI Overviews, and Perplexity pick local businesses to recommend, and what metro Atlanta owners can do to get named by AI search.",
+      keywords: ["how to get my business recommended by chatgpt", "ai search optimization atlanta", "AEO", "GEO", "Google AI Overviews", "Perplexity", "local AI search"],
+      focusKeyword: "how to get my business recommended by chatgpt"
+    },
+    date: "2026-12-17",
+    author: "Digital Mosaic Studios Team",
+    category: "AI Search",
+    tags: ["AI search", "AEO", "ChatGPT", "Atlanta", "local SEO", "Google Business Profile"],
+    readTime: "6 min read",
+    image: "/blog/digital-marketing-trends.jpg"
+  },
+  {
     id: "local-seo-metro-atlanta-map-pack",
     title: "Local SEO for Metro Atlanta Businesses: How to Show Up in 'Near Me' and Map Pack Searches",
     excerpt: "When someone in Marietta or Atlanta searches for a service 'near me,' do you show up? Learn how local SEO works and the practical steps that help metro Atlanta businesses rank in Google's map pack.",
