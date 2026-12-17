@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "page-dates": "node scripts/page-dates.mjs"
   },
   "dependencies": {
     "@fontsource/figtree": "^5.2.8",

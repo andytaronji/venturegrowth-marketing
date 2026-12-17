@@ -62,18 +62,18 @@ const EnhancedHero = () => {
 
               <div className="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
                 <Link 
-                  href="/contact" 
+                  href="/ai-visibility-snapshot" 
                   className="px-6 py-3 sm:px-8 sm:py-4 font-medium font-figtree rounded-full transition-all duration-200 transform hover:scale-105 shadow-button hover:shadow-button-hover bg-accent text-white hover:bg-light-accent hover:text-white flex flex-col items-center text-sm sm:text-base"
+                >
+                  <span>Free AI Visibility</span>
+                  <span>Snapshot</span>
+                </Link>
+                <Link 
+                  href="/contact" 
+                  className="px-6 py-3 sm:px-8 sm:py-4 font-medium font-figtree rounded-full transition-all duration-200 transform hover:scale-105 shadow-button hover:shadow-button-hover bg-transparent border-2 border-white text-white hover:bg-white hover:text-primary hover:border-white flex flex-col items-center text-sm sm:text-base"
                 >
                   <span>Book a Free</span>
                   <span>Consultation</span>
-                </Link>
-                <Link 
-                  href="/services" 
-                  className="px-6 py-3 sm:px-8 sm:py-4 font-medium font-figtree rounded-full transition-all duration-200 transform hover:scale-105 shadow-button hover:shadow-button-hover bg-transparent border-2 border-white text-white hover:bg-white hover:text-primary hover:border-white flex flex-col items-center text-sm sm:text-base"
-                >
-                  <span>See Our</span>
-                  <span>Services</span>
                 </Link>
               </div>
             </div>

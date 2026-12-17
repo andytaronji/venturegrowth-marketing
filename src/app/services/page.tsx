@@ -13,6 +13,18 @@ interface IconCard {
 
 const iconCards: IconCard[] = [
   {
+    name: "AI Search (AEO)",
+    href: "/services/aeo",
+    one: "Get named when customers ask ChatGPT, Google or Perplexity who to hire.",
+    bullets: ["Free AI visibility snapshot to start", "Bing, listings and crawler access fixed", "Same questions re-checked every month"],
+    gradient: "from-[#0d2a66] to-[#2f6bd6]",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-10 h-10">
+        <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" /><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" />
+      </svg>
+    ),
+  },
+  {
     name: "Social Media",
     href: "/services/social-media",
     one: "Consistent, on-brand posts without you lifting a finger.",
@@ -157,7 +169,7 @@ export default function ServicesPage() {
           ))}
 
           {/* CTA card */}
-          <Link href="/contact" className="group bg-gray-50 border border-gray-200 rounded-2xl p-6 flex flex-col items-center justify-center text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <Link href="/contact" className="group sm:col-span-2 lg:col-span-3 bg-gray-50 border border-gray-200 rounded-2xl p-6 flex flex-col items-center justify-center text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
             <h3 className="font-figtree font-extrabold text-base text-primary">Not sure what you need?</h3>
             <p className="font-figtree text-[13px] text-gray-600 mt-2 mb-3">Tell us your goal — we&rsquo;ll point you to the right fix.</p>
             <span className="font-figtree text-[11px] font-extrabold uppercase tracking-wide text-white bg-accent px-3 py-1.5 rounded-md group-hover:bg-light-accent transition-colors">Free consultation</span>

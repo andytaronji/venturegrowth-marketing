@@ -17,14 +17,25 @@ declare global {
   }
 }
 
-const ContactForm = () => {
+interface ContactFormProps {
+  /** Preselects the subject (must match one of the options below). */
+  defaultSubject?: string;
+  /** Overrides the message box placeholder. */
+  messagePlaceholder?: string;
+  /** Heading above the form. */
+  heading?: string;
+  /** Submit button text. */
+  submitLabel?: string;
+}
+
+const ContactForm = ({ defaultSubject = '', messagePlaceholder, heading = 'Get in Touch', submitLabel = 'Send Message' }: ContactFormProps = {}) => {
   const [recaptchaToken, setRecaptchaToken] = useState<string | null>(null);
   
   const [formData, setFormData] = useState({
     name: '',
     email: '',
     phone: '',
-    subject: '',
+    subject: defaultSubject,
     message: '',
     // Honeypot fields for bot detection
     website: '', // Hidden field - bots will fill this
@@ -198,7 +209,7 @@ const ContactForm = () => {
           name: '',
           email: '',
           phone: '',
-          subject: '',
+          subject: defaultSubject,
           message: '',
           website: '',
           company_name: '',
@@ -232,7 +243,7 @@ const ContactForm = () => {
     <div className="bg-white rounded-lg shadow-subtle p-6 md:p-8 border border-bg-secondary">
       <div>
         <h2 className="text-card-title text-2xl mb-6 text-center">
-          Get in Touch
+          {heading}
         </h2>
         
         {formStatus.submitted && (
@@ -308,6 +319,8 @@ const ContactForm = () => {
                 }}
               >
                 <option value="">Select a subject</option>
+                <option value="Free AI Visibility Snapshot">Free AI Visibility Snapshot</option>
+                <option value="AI Visibility Audit">AI Visibility Audit ($300–500)</option>
                 <option value="Startup Growth Consultation">Startup Growth Consultation</option>
                 <option value="Small Business Marketing Audit">Small Business Marketing Audit</option>
                 <option value="Marketing Consultations">Marketing Consultations</option>
@@ -386,7 +399,7 @@ const ContactForm = () => {
               rows={5}
               className="w-full px-4 py-2 border border-black rounded-md focus:outline-none focus:ring-1 focus:ring-accent focus:border-accent transition-all duration-200 text-black"
               required
-              placeholder="Tell us about your business and how we can help you grow..."
+              placeholder={messagePlaceholder ?? "Tell us about your business and how we can help you grow..."}
             ></textarea>
           </div>
           
@@ -406,7 +419,7 @@ const ContactForm = () => {
               disabled={isSubmitting || !recaptchaToken}
               className={`font-figtree px-6 py-2.5 bg-accent text-white font-medium rounded-md hover:bg-light-accent hover:text-white transition-colors duration-200 ${isSubmitting || !recaptchaToken ? 'opacity-70 cursor-not-allowed' : ''}`}
             >
-              {isSubmitting ? 'Sending...' : 'Send Message'}
+              {isSubmitting ? 'Sending...' : submitLabel}
             </button>
           </div>
         </form>
