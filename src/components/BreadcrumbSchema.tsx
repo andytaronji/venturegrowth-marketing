@@ -45,6 +45,18 @@ const BreadcrumbSchema = () => {
           case 'seo':
             name = 'SEO';
             break;
+          case 'aeo':
+            name = 'AI Search Optimization';
+            break;
+          case 'chatgpt':
+            name = 'ChatGPT';
+            break;
+          case 'google-ai-overviews':
+            name = 'Google AI Overviews';
+            break;
+          case 'ai-visibility-snapshot':
+            name = 'AI Visibility Snapshot';
+            break;
           case 'social-media':
             name = 'Social Media';
             break;
