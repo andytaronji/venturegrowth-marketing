@@ -1,5 +1,7 @@
 import { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
+import { getCaseStudy } from "@/data/caseStudies";
 import EnhancedCTASection from "@/components/EnhancedCTASection";
 
 export const metadata: Metadata = {
@@ -30,6 +32,10 @@ interface Project {
   brief: string;
   built: string[];
   stack: string[];
+  /** Case-study slug under /work, when one exists. */
+  caseStudy?: string;
+  /** Relationship disclosure shown on the card. */
+  note?: string;
 }
 
 const projects: Project[] = [
@@ -41,6 +47,8 @@ const projects: Project[] = [
     alt: "Towne Lake Grounds Co. website homepage",
     brief:
       "A premium exterior-washing, lawn-care and garden-design company needed a site that felt as polished as its service — and pulled in local search across every town it covers.",
+    caseStudy: "towne-lake-grounds",
+    note: "Owned by our founder, Andrew Taronji.",
     built: [
       "Full custom website with a refined, high-end brand look",
       "Instant online estimate tool — quotes before a site visit",
@@ -189,6 +197,7 @@ export default function WorkPage() {
                 </p>
                 <p className="font-figtree text-sm text-gray-600 mt-3 mb-4 leading-relaxed">
                   {p.brief}
+                  {p.note && <span className="block mt-1.5 text-gray-700 font-semibold">{p.note}</span>}
                 </p>
                 <p className="font-figtree text-[11px] font-extrabold tracking-widest uppercase text-accent mb-2">
                   What we built
@@ -211,6 +220,14 @@ export default function WorkPage() {
                     </span>
                   ))}
                 </div>
+                {p.caseStudy && getCaseStudy(p.caseStudy) && (
+                  <Link
+                    href={`/work/${p.caseStudy}`}
+                    className="mt-5 self-start font-figtree text-sm font-bold text-[#0052a3] underline underline-offset-2 hover:text-primary"
+                  >
+                    Read the case study →
+                  </Link>
+                )}
               </div>
             </article>
           ))}
